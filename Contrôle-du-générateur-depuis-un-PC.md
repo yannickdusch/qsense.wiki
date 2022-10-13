@@ -6,7 +6,7 @@
 >     - RS-232
 
 
-(1) On choisit la communication via LAN (Ethernet) sous protocole VXI-11.
+(1) On choisit la communication via LAN (Ethernet) sous protocole VXI-11. On se munit donc d'un câble Ethernet.
 
 (2) On installe "Agilent IO Libraries" sur son PC.
 
