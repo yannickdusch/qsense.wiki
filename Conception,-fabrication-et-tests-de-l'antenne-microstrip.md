@@ -2,11 +2,13 @@ Pour les besoins de notre expérience, nous souhaitons reproduire le modèle d'a
 
 Le projet sera développé sur le logiciel KiCad6.0.
 
-**I] Généralités - Considérations sur le régime HF**
-
 > Aides au développement : 
 > - "Designing a PCB patch antenna for Wifi and Bluetooth | KiCad | Philip Salmony" (YouTube)
 > - antenna-theory.com
 
+**I] Généralités - Considérations sur le régime HF**
 
+**II] Prototypage maison**
+
+**III] Commande chez un fabricant**
 
