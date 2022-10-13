@@ -14,6 +14,8 @@ L'antenne est alimentée par un circuit amont (typiquement : circuit 50Ω). Pour
 
 Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres fournis dans la publication. L'objectif premier est de reproduire à l'identique cette antenne, puis de réaliser quelques variantes.
 
+Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial.
+
 **III] Prototypage maison**
 
 **IV] Commande chez un fabricant**
