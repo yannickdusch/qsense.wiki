@@ -1,0 +1,5 @@
+Pour les besoins de notre expérience, nous souhaitons reproduire le modèle d'antenne microstrip proposé dans la publication de Kento Sasaki, Yasuaki Monnai, Soya Saijo, et al. intitulée "_Broadband, large-area microwave antenna for optically detected magnetic resonance of nitrogen-vacancy centers in diamond_" (2016).
+
+Le projet sera développé sur le logiciel KiCad6.0.
+
+**I] Généralités - Considérations sur le régime HF**
