@@ -14,7 +14,9 @@ L'antenne est alimentée par un circuit amont (typiquement : circuit 50Ω). Pour
 
 Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres fournis dans la publication (valeurs en mm). L'objectif premier est de reproduire à l'identique cette antenne, puis de réaliser quelques variantes.
 
-![image](https://user-images.githubusercontent.com/92740883/195638154-58d862cc-1353-4917-a05a-afbf2dcad291.png)
+![Schéma antenne](https://user-images.githubusercontent.com/92740883/195640668-3fd56b8c-d822-4a2d-9ad0-7a5d3237b617.PNG)
+
+Les paramètres importants sont ici _g_, _r_, _R_ et _s_.
 
 **III] Prototypage maison**
 
@@ -24,7 +26,11 @@ Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad
 
 Ce processus est suffisant pour un prototype "fait maison". Dans l'optique d'une fabrication faite par un prestataire extérieur (mieux doté en matériel), on ajoute l'empreinte du connecteur SMA en bord de carte.
 
+On réalise par la même occasion et suivant le même procédé deux autres prototypes pour lesquels on change certains paramètres. Ces versions v02 et v03 sont ainsi définies avec (g = 0,2 mm ; r = 1,06 mm) et (g = 0,3 mm ; r = 1,69 mm) respectivement.
+
 **IV] Commande chez un fabricant**
+
+On veut cette fois réaliser fidèlement l'antenne proposée dans la publication de Sasaki, Monnai et Saijo. Dans le _PCB Editor_ de KiCad, on rajoute au modèle v01 l'empreinte du connecteur SMA. Cette empreinte a été réalisée à la main à partir des dimensions connues du connecteur dont on dispose. On définit de plus un schéma électrique dans le _Schematic Editor_ (voir ci-dessous).
 
 ![image](https://user-images.githubusercontent.com/92740883/195625244-9960b9f8-8ed2-4737-86ad-8839328263e1.png)
 
