@@ -8,7 +8,10 @@ Le projet sera développé sur le logiciel KiCad6.0.
 
 **I] Généralités - Considérations sur le régime HF**
 
-**II] Prototypage maison**
+**II] Modélisation et paramétrage**
 
-**III] Commande chez un fabricant**
+**III] Prototypage maison**
 
+**IV] Commande chez un fabricant**
+
+**V] Tests et traitement de données**
