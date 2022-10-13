@@ -24,4 +24,6 @@ Ce processus est suffisant pour un prototype "fait maison". Dans l'optique d'une
 
 **IV] Commande chez un fabricant**
 
+![image](https://user-images.githubusercontent.com/92740883/195625244-9960b9f8-8ed2-4737-86ad-8839328263e1.png)
+
 **V] Tests et traitement de données**
