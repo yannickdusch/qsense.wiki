@@ -18,7 +18,7 @@ Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres f
 
 Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial (SMA).
 
-Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad.
+Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad. On n'associe pas de schéma électrique à l'antenne (_Schematics_ sur KiCad) et on n'importe donc pas d'empreintes de composants dans le _PCB Editor_. On commence par tracer la forme de l'antenne sur la couche 'Margin', puis on trace par-dessus la zone à remplir de cuivre en plaçant autant de points que nécessaire (on travaille ici sur la couche 'F.Cu').
 
 **IV] Commande chez un fabricant**
 
