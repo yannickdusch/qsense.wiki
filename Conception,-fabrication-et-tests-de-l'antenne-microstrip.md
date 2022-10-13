@@ -1,4 +1,4 @@
-Pour les besoins de notre expérience, nous souhaitons reproduire le modèle d'antenne microstrip proposé dans la publication de Kento Sasaki, Yasuaki Monnai, Soya Saijo, et al. intitulée "_Broadband, large-area microwave antenna for optically detected magnetic resonance of nitrogen-vacancy centers in diamond_" (2016).
+Pour les besoins de notre expérience, nous souhaitons reproduire le modèle d'antenne microstrip proposé dans la publication de Kento Sasaki, Yasuaki Monnai, Soya Saijo, et al. intitulée "_Broadband, large-area microwave antenna for optically detected magnetic resonance of nitrogen-vacancy centers in diamond_" (2016). Cette antenne est prévue pour transmettre autour de 2,87 GHz, ce qui correspond à la bande de fréquence permettant d'exciter les états fondamentaux porteurs des doublets d'électron de spin ±1.
 
 Le projet sera développé sur le logiciel KiCad6.0.
 
@@ -11,6 +11,8 @@ Le projet sera développé sur le logiciel KiCad6.0.
 L'antenne est alimentée par un circuit amont (typiquement : circuit 50Ω). Pour transmettre un maximum de puissance, il est nécessaire de réaliser une adaptation d'impédance. Cette adaptation est progressive le long de la ligne de courant et peut se faire via l'adoption d'une certaine forme pour la tige de l'antenne. Dans notre cas, la publication emploie une méthode d'adaptation linéaire. Les impédances source et de charge sont alors reliées linéairement. Ceci explique la forme trapézoïdale de la tige.
 
 **II] Modélisation et paramétrage**
+
+Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres fournis dans la publication. L'objectif premier est de reproduire à l'identique cette antenne, puis de réaliser quelques variantes.
 
 **III] Prototypage maison**
 
