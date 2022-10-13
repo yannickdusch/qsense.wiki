@@ -1,9 +1,9 @@
-- Modèle : Agilent E4438C
-- Type : ESG
-- Connectique supportée (interfaces de communication) :
-    - LAN (10BASE-T voire 100BASE-T Ethernet) [sous prot. VXI-11 (recommandé), Sockets, TELNET*, FTP*]
-    - GPIB
-    - RS-232
+> - Modèle : Agilent E4438C
+> - Type : ESG
+> - Connectique supportée (interfaces de communication) :
+>     - LAN (10BASE-T voire 100BASE-T Ethernet) [sous prot. VXI-11 (recommandé), Sockets, TELNET*, FTP*]
+>     - GPIB
+>     - RS-232
 
 
 • On choisit la communication via LAN (Ethernet) sous protocole VXI-11.
