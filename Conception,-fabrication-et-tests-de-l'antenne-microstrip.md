@@ -12,18 +12,22 @@ L'antenne est alimentée par un circuit amont (typiquement : circuit 50Ω). Pour
 
 **II] Modélisation et paramétrage**
 
-Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres fournis dans la publication. L'objectif premier est de reproduire à l'identique cette antenne, puis de réaliser quelques variantes.
+Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres fournis dans la publication (valeurs en mm). L'objectif premier est de reproduire à l'identique cette antenne, puis de réaliser quelques variantes.
+
+![image](https://user-images.githubusercontent.com/92740883/195638154-58d862cc-1353-4917-a05a-afbf2dcad291.png)
 
 **III] Prototypage maison**
 
 Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial (SMA). On néglige pour l'instant la couche de résine sur le dessus.
 
-Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad. On n'associe pas de schéma électrique à l'antenne (_Schematic Editor_ sur KiCad) et on n'importe donc pas d'empreintes de composants dans le _PCB Editor_. On commence par tracer la forme de l'antenne sur la couche 'Margin', puis on trace par-dessus la zone à remplir de cuivre en plaçant autant de points que nécessaire (on travaille ici sur la couche 'F.Cu'). Pour un remplissage optimal, on efface au préalable le dessin d'appui (couche 'Margin').
+Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad. On n'associe aucun schéma électrique à l'antenne (_Schematic Editor_ sur KiCad) et on n'importe donc pas d'empreintes de composants dans le _PCB Editor_. On commence par tracer la forme de l'antenne sur la couche 'Margin', puis on trace par-dessus la zone à remplir de cuivre en plaçant autant de points que nécessaire (on travaille ici sur la couche 'F.Cu'). Pour un remplissage optimal, on efface au préalable le dessin d'appui (couche 'Margin').
 
 Ce processus est suffisant pour un prototype "fait maison". Dans l'optique d'une fabrication faite par un prestataire extérieur (mieux doté en matériel), on ajoute l'empreinte du connecteur SMA en bord de carte.
 
 **IV] Commande chez un fabricant**
 
 ![image](https://user-images.githubusercontent.com/92740883/195625244-9960b9f8-8ed2-4737-86ad-8839328263e1.png)
+
+![image](https://user-images.githubusercontent.com/92740883/195627709-bd76e593-f0ce-43a7-ba1a-1d4a68508465.png)
 
 **V] Tests et traitement de données**
