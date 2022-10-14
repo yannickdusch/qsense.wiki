@@ -16,6 +16,7 @@ Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres f
 
 ![Schéma antenne](https://user-images.githubusercontent.com/92740883/195640668-3fd56b8c-d822-4a2d-9ad0-7a5d3237b617.PNG)
 
+
 Les paramètres importants sont ici _g_, _r_, _R_ et _s_. Ces paramètres sont reliés aux grandeurs électriques de l'antenne.
 
 La publication nous donne (dans l'approximation du circuit LRC pour l'antenne) :
@@ -35,7 +36,7 @@ Ainsi en théorie, si on fixe l'une ou l'autre des valeurs on est capable de ret
 
 **III] Prototypage maison**
 
-Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial (SMA). On néglige pour l'instant la couche de résine sur le dessus.
+Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial (SMA). On néglige pour l'instant la couche de résine sur le dessus. Les épaisseurs souhaitées sont de 18 µm pour le cuivre et 1,6 mm pour le FR4.
 
 Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad. On n'associe aucun schéma électrique à l'antenne (_Schematic Editor_ sur KiCad) et on n'importe donc pas d'empreintes de composants dans le _PCB Editor_. On commence par tracer la forme de l'antenne sur la couche 'Margin', puis on trace par-dessus la zone à remplir de cuivre en plaçant autant de points que nécessaire (on travaille ici sur la couche 'F.Cu'). Pour un remplissage optimal, on efface au préalable le dessin d'appui (couche 'Margin'). Sur la couche 'Edge.Cuts', on définit la forme de la carte (rectangle de 60 x 20 mm).
 
@@ -59,14 +60,22 @@ On définit de plus un schéma électrique dans le _Schematic Editor_ auquel on 
 
 ![image](https://user-images.githubusercontent.com/92740883/195625244-9960b9f8-8ed2-4737-86ad-8839328263e1.png)
 
+
 ![image](https://user-images.githubusercontent.com/92740883/195627709-bd76e593-f0ce-43a7-ba1a-1d4a68508465.png)
+
 
 **V] Tests et traitement de données**
 
-On teste en premier lieu les trois premiers prototypes d'antenne (v01, v02, v03) grâce à un analyseur. Le connecteur SMA est soudé directement sur le cuivre en bout d'antenne. L'analyseur permet de réaliser un balayage en fréquences. Il envoie un signal sur un port émetteur (noté 1) et mesure l'amplitude du signal réfléchi vers ce même port (coefficient S11). On doit observer un creux de réflexion autour de la fréquence centrale de l'antenne.
+On teste en premier lieu les trois premiers prototypes d'antenne (v01, v02, v03) grâce à un analyseur. Le connecteur SMA est soudé directement sur le cuivre en bout d'antenne.
+
+![Prototypes Antennes](https://user-images.githubusercontent.com/92740883/195810263-c29ff7ba-d32f-4fec-a3e9-eb571823f5bc.jpg)
+
+
+L'analyseur permet de réaliser un balayage en fréquences. Il envoie un signal sur un port émetteur (noté 1) et mesure l'amplitude du signal réfléchi vers ce même port (coefficient S11). On doit observer un creux de réflexion autour de la fréquence centrale de l'antenne.
 
 En balayant de 1 à 4 GHz, on obtient ainsi une courbe de réflexion (exprimée en dB) en fonction de la fréquence. Les trois courbes sont réalisées puis affichées avec MatLab.
 
 ![Reponse_antennes](https://user-images.githubusercontent.com/92740883/195792520-8b51a9b1-745f-486d-aa02-1cfe7310dfbe.png)
+
 
 On voit que l'on perd en qualité à mesure que l'on s'écarte du design original. En effet, on observe que la fréquence centrale et le facteur de qualité diminuent lorsque les valeurs de _g_ et _r_ augmentent. On peut en déduire que la formule liant _g_ et _r_ (à fréquence centrale constante) calculée au-dessus n'est pas valide.
