@@ -63,6 +63,8 @@ On définit de plus un schéma électrique dans le _Schematic Editor_ auquel on 
 ![image](https://user-images.githubusercontent.com/92740883/195625244-9960b9f8-8ed2-4737-86ad-8839328263e1.png)
 
 
+Le PCB est commandé chez Eurocircuits. Passer par un fabricant spécialisé permet de gagner en précision et en finitions (l'antenne est livrée avec la couche de résine protectrice sur le dessus). On ajoute quelques informations et repères sur la couche 'F.Silkscreen' pour faciliter l'identification et l'utilisation de l'antenne.
+
 ![image](https://user-images.githubusercontent.com/92740883/195627709-bd76e593-f0ce-43a7-ba1a-1d4a68508465.png)
 
 
