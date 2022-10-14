@@ -16,7 +16,7 @@ Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres f
 
 ![Schéma antenne](https://user-images.githubusercontent.com/92740883/195640668-3fd56b8c-d822-4a2d-9ad0-7a5d3237b617.PNG)
 
-Les paramètres importants sont ici _g_, _r_, _R_ et _s_.
+Les paramètres importants sont ici _g_, _r_, _R_ et _s_. Ces paramètres sont reliés aux grandeurs électriques de l'antenne.
 
 **III] Prototypage maison**
 
