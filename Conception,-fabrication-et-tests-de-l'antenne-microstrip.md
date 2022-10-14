@@ -50,8 +50,9 @@ On obtient au final :
 
 **IV] Commande chez un fabricant**
 
-On veut cette fois réaliser fidèlement l'antenne proposée dans la publication de Sasaki, Monnai et Saijo. Dans le _PCB Editor_ de KiCad, on rajoute au modèle v01 l'empreinte du connecteur SMA. Cette empreinte a été réalisée à la main à partir des dimensions connues du connecteur dont on dispose.
+On veut cette fois réaliser fidèlement l'antenne proposée dans la publication de Sasaki, Monnai et Saijo. Dans le _PCB Editor_ de KiCad, on rajoute au modèle v01 l'empreinte du connecteur SMA. Cette empreinte a été réalisée à la main à partir des dimensions connues du connecteur dont on dispose (les valeurs sont données en mm).
 
+![Empreinte SMA](https://user-images.githubusercontent.com/92740883/195808890-2633d037-0fb4-4932-b746-81c455939be6.PNG)
 
 
 On définit de plus un schéma électrique dans le _Schematic Editor_ auquel on associe l'empreinte du connecteur.
