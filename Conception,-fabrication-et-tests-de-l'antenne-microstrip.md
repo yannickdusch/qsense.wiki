@@ -93,3 +93,6 @@ On trace la courbe de réflexion dans un tableur.
 
 ![image](https://user-images.githubusercontent.com/92740883/195848717-a6133f1c-e517-4159-a15d-bc0d3b4a5d0c.png)
 
+Il est alors intéressant de comparer la réponse de cette antenne avec celle du prototype v01.
+
+![image](https://user-images.githubusercontent.com/92740883/195858106-6e24cae0-3f8b-4f24-9f60-f3e11d0738c5.png)
