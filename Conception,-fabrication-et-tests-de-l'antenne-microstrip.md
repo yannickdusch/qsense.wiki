@@ -44,4 +44,4 @@ En balayant de 1 à 4 GHz, on obtient ainsi une courbe de réflexion (exprimée 
 
 ![Reponse_antennes](https://user-images.githubusercontent.com/92740883/195792520-8b51a9b1-745f-486d-aa02-1cfe7310dfbe.png)
 
-On voit que l'on perd en qualité à mesure que l'on s'écarte du design original. En effet, on observe que la fréquence centrale et le facteur de qualité diminuent lorsque les valeurs de _g_ et _r_ augmentent.
+On voit que l'on perd en qualité à mesure que l'on s'écarte du design original. En effet, on observe que la fréquence centrale et le facteur de qualité diminuent lorsque les valeurs de _g_ et _r_ augmentent. On peut en déduire que la formule liant _g_ et _r_ (à fréquence centrale constante) calculée au-dessus n'est pas valide.
