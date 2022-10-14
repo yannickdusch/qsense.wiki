@@ -37,3 +37,7 @@ On veut cette fois réaliser fidèlement l'antenne proposée dans la publication
 ![image](https://user-images.githubusercontent.com/92740883/195627709-bd76e593-f0ce-43a7-ba1a-1d4a68508465.png)
 
 **V] Tests et traitement de données**
+
+On teste les trois premiers prototypes d'antenne (v01, v02, v03) grâce à un analyseur. Le connecteur SMA est soudé directement sur le cuivre en bout d'antenne. L'analyseur permet de réaliser un balayage en fréquences. Il envoie un signal sur un port émetteur (noté 1) et mesure l'amplitude du signal réfléchi vers ce même port (coefficient S11). On doit observer un creux de réflexion autour de la fréquence centrale de l'antenne.
+
+En balayant de 1 à 4 GHz, on obtient ainsi une courbe de réflexion en fonction de la fréquence. Les trois courbes sont réalisées puis affichées avec MatLab.
