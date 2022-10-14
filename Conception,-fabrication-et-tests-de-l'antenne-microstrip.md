@@ -31,6 +31,8 @@ En posant g0 = 0,1 mm et r0 = 0,5 mm, on peut lier _g_ et _r_ par la relation (p
 
 Ce qui donne la relation adimensionnée _52g = 10,9r - r²_
 
+Ainsi en théorie, si on fixe l'une ou l'autre des valeurs on est capable de retrouver l'autre pour que la fréquence centrale de l'antenne soit conservée.
+
 **III] Prototypage maison**
 
 Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial (SMA). On néglige pour l'instant la couche de résine sur le dessus.
