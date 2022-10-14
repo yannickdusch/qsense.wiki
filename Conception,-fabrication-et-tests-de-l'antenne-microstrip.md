@@ -26,7 +26,15 @@ Cette première version est conçue intégralement dans le _PCB Editor_ de KiCad
 
 Ce processus est suffisant pour un prototype "fait maison". Dans l'optique d'une fabrication faite par un prestataire extérieur (mieux doté en matériel), on ajoute l'empreinte du connecteur SMA en bord de carte.
 
-On réalise par la même occasion et suivant le même procédé deux autres prototypes pour lesquels on change certains paramètres. Ces versions v02 et v03 sont ainsi définies avec (g = 0,2 mm ; r = 1,06 mm) et (g = 0,3 mm ; r = 1,69 mm) respectivement.
+On réalise par la même occasion et suivant le même procédé deux autres prototypes pour lesquels on change certains paramètres. Les différentes versions de l'antenne ont été réalisées à la main en changeant à chaque fois la valeur du gap _g_. Seule la valeur du petit rayon _r_ a été modifiée en conséquence pour conserver (en théorie) la valeur de la fréquence centrale. On s'appuie pour cela sur la relation (adimensionnée) : _52g = 10,9r - r²_
+
+On obtient au final : 
+
+- v01 : g = 0,1 => r = 0,5 [version original]
+
+- v02 : g = 0,2 => r = 1,06
+
+- v03 : g = 0,3 => r = 1,69
 
 **IV] Commande chez un fabricant**
 
