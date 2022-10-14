@@ -18,6 +18,19 @@ Pour concevoir le prototype de l'antenne, nous nous basons sur les paramètres f
 
 Les paramètres importants sont ici _g_, _r_, _R_ et _s_. Ces paramètres sont reliés aux grandeurs électriques de l'antenne.
 
+La publication nous donne (dans l'approximation du circuit LRC pour l'antenne) :
+- _L0 ∝ r_
+- _R0 ∝ 1/(R-s-r)_
+- _C0 ∝ (R+s-r)/g_
+
+Ainsi : _Ω0² = 1/(L0*C0)_ ∝ _g/(r(R+s-r))_
+
+Et donc à pulsation constante : _g ∝ r(R+s-r)_.
+
+En posant g0 = 0,1 mm et r0 = 0,5 mm, on peut lier _g_ et _r_ par la relation (pour _R_ et _s_ constants aux valeurs données ci-dessus) : _g/g0 = (r(R+s-r))/(r0(R+s-r0))_
+
+Ce qui donne la formule adimensionnée _52g = 10,9r - r²_
+
 **III] Prototypage maison**
 
 Pour la v01 du prototype, on utilise un modèle à trois couches ( Cu | FR4 | Cu ). L'antenne est découpée dans la couche supérieure et est alimentée à sa base par un connecteur coaxial (SMA). On néglige pour l'instant la couche de résine sur le dessus.
