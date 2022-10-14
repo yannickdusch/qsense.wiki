@@ -49,6 +49,8 @@ On obtient au final :
 - v02 : g = 0,2 => r = 1,06
 - v03 : g = 0,3 => r = 1,69
 
+Les trois prototypes sont fabriqués de manière artisanale par un procédé d'insolation.
+
 **IV] Commande chez un fabricant**
 
 On veut cette fois réaliser fidèlement l'antenne proposée dans la publication de Sasaki, Monnai et Saijo. Dans le _PCB Editor_ de KiCad, on rajoute au modèle v01 l'empreinte du connecteur SMA. Cette empreinte a été réalisée à la main à partir des dimensions connues du connecteur dont on dispose (les valeurs sont données en mm).
