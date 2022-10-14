@@ -29,7 +29,7 @@ Et donc à pulsation constante : _g ∝ r(R+s-r)_.
 
 En posant g0 = 0,1 mm et r0 = 0,5 mm, on peut lier _g_ et _r_ par la relation (pour _R_ et _s_ constants aux valeurs données ci-dessus) : _g/g0 = (r(R+s-r))/(r0(R+s-r0))_
 
-Ce qui donne la formule adimensionnée _52g = 10,9r - r²_
+Ce qui donne la relation adimensionnée _52g = 10,9r - r²_
 
 **III] Prototypage maison**
 
@@ -42,11 +42,8 @@ Ce processus est suffisant pour un prototype "fait maison". Dans l'optique d'une
 On réalise par la même occasion et suivant le même procédé deux autres prototypes pour lesquels on change certains paramètres. Les différentes versions de l'antenne ont été réalisées à la main en changeant à chaque fois la valeur du gap _g_. Seule la valeur du petit rayon _r_ a été modifiée en conséquence pour conserver (en théorie) la valeur de la fréquence centrale. On s'appuie pour cela sur la relation (adimensionnée) : _52g = 10,9r - r²_
 
 On obtient au final : 
-
 - v01 : g = 0,1 => r = 0,5 [version original]
-
 - v02 : g = 0,2 => r = 1,06
-
 - v03 : g = 0,3 => r = 1,69
 
 **IV] Commande chez un fabricant**
