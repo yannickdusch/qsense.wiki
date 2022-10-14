@@ -83,3 +83,7 @@ En balayant de 1 à 4 GHz, on obtient ainsi une courbe de réflexion (exprimée 
 
 
 On voit que l'on perd en qualité à mesure que l'on s'écarte du design original. En effet, on observe que la fréquence centrale et le facteur de qualité diminuent lorsque les valeurs de _g_ et _r_ augmentent. On peut en déduire que la formule liant _g_ et _r_ (à fréquence centrale constante) calculée au-dessus n'est pas valide.
+
+On teste de la même manière l'antenne fabriquée par _Eurocircuits_.
+
+![Antenne Eurocircuits](https://user-images.githubusercontent.com/92740883/195841109-e0514903-8e69-4d70-8843-d7f770c373e6.jpg)
