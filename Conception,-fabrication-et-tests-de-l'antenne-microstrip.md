@@ -87,3 +87,9 @@ On voit que l'on perd en qualité à mesure que l'on s'écarte du design origina
 On teste de la même manière l'antenne fabriquée par _Eurocircuits_.
 
 ![Antenne Eurocircuits](https://user-images.githubusercontent.com/92740883/195841109-e0514903-8e69-4d70-8843-d7f770c373e6.jpg)
+
+
+On trace la courbe de réflexion dans un tableur.
+
+![image](https://user-images.githubusercontent.com/92740883/195848717-a6133f1c-e517-4159-a15d-bc0d3b4a5d0c.png)
+
