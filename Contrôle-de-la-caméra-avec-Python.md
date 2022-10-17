@@ -1,5 +1,3 @@
-**Utilisation de la caméra :**
-
 > Modèle : Hamamatsu Orca-Flash4.0 V3 (n° C13440-20CU)
 
 > Connectique : USB3.0 (40 fr/s pour 2048x2048 px en sortie 16 bits)
