@@ -11,7 +11,7 @@ Ce modèle, prévu à l'origine pour faire se déplacer des objets magnétiques,
 
 **I] Description de l'électroaimant**
 
-Ce design comporte huit bobines de cuivre possédant un cœur en fer qui se répartissent dans les huit sommets d'un parallélépipède dont les plans diagonaux sont des carrés. Ces huit bobines sont des cylindres dont les axes pointent vers le centre de la structure (zone où l'on placera l'échantillon).
+Ce design comporte huit bobines de cuivre (un cœur en fer) qui se répartissent dans les huit sommets d'un parallélépipède dont les plans diagonaux sont des carrés. Ces huit bobines sont des cylindres dont les axes pointent vers le centre de la structure (zone où l'on placera l'échantillon).
 
 **II] Simulations**
 
