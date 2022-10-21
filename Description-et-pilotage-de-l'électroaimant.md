@@ -18,3 +18,5 @@ Ce design comporte huit bobines de cuivre (avec cœur en fer) qui se répartisse
 Afin de comprendre comment se comporte le champ magnétique dans la zone d'intérêt, on procède en amont à des simulations sur le logiciel _Comsol Multiphysics_.
 
 En premier lieu, on simule en 2D les quatre bobines appartenant à un même plan diagonal.
+
+Cette première simulation permet de comprendre comment coupler l'intensité des courants alimentant les quatre bobines d'un même plan diagonal pour pouvoir contrôler l'orientation du champ dans ce plan. 
