@@ -2,4 +2,9 @@ Pour cette expérience, on souhaite pouvoir appliquer à l'échantillon de diama
 
 Les bobines de Helmholtz tridimensionnelles (trois paires de bobines disposées perpendiculairement deux à deux) peuvent permettre de créer un champ homogène dans une zone relativement étendue à des intensités plutôt faibles (on s'en sert généralement pour compenser le champ magnétique terrestre). On souhaite cependant pouvoir créer un champ homogène de plus haute intensité dans une zone plus réduite (de la taille de notre échantillon).
 
-On s'intéresse donc au design d'électroaimant proposé dans la publication de 
+On s'intéresse donc au design d'électroaimant proposé dans la publication de Jianing Li, Huaping Wang, Qing Shi et al. intitulée "_Biped Walking of Magnetic Microrobot in Oscillating Field for Indirect Manipulation of Non-Magnetic Objects_" (2020). Illustration ci-dessous.
+
+![Électroaimant](https://user-images.githubusercontent.com/92740883/197227287-72475d00-6e74-417d-b2ca-0285cd8c13ef.PNG)
+
+
+Ce modèle doit pouvoir 
