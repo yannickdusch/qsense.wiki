@@ -7,4 +7,4 @@ On s'intéresse donc au design d'électroaimant proposé dans la publication de 
 ![Électroaimant](https://user-images.githubusercontent.com/92740883/197227287-72475d00-6e74-417d-b2ca-0285cd8c13ef.PNG)
 
 
-Ce modèle doit pouvoir 
+Ce modèle, prévu à l'origine pour faire se déplacer des objets magnétiques, doit pouvoir intégrer le montage en laissant de la place à l'antenne et au diamant au milieu ainsi qu'à la tête de microscope qui vient s'insérer par le haut.
