@@ -19,4 +19,13 @@ Afin de comprendre comment se comporte le champ magnétique dans la zone d'inté
 
 En premier lieu, on simule en 2D les quatre bobines appartenant à un même plan diagonal.
 
-Cette première simulation permet de comprendre comment coupler l'intensité des courants alimentant les quatre bobines d'un même plan diagonal pour pouvoir contrôler l'orientation du champ dans ce plan. 
+Cette première simulation permet de comprendre comment coupler l'intensité des courants alimentant les quatre bobines d'un même plan diagonal pour pouvoir contrôler l'orientation du champ dans ce plan. Ci-dessous on introduit les paramètres considérés pour définir l'orientation du champ dans le plan y-z.
+
+![Champ bobines plan yz](https://user-images.githubusercontent.com/92740883/197263690-306f42d9-5aa8-4051-bb02-0beabc2e78f4.png)
+
+
+Afin de produire un champ magnétique homogène orienté selon un angle φ (en radians) par rapport à l'axe y, on doit appliquer aux bobines des courants continus d'intensités égales à : 
+- I1 = I*cos(φ + 3π/4)
+- I2 = I*cos(φ + π/4)
+- I3 = I*cos(φ - π/4)
+- I4 = I*cos(φ - 3π/4)
