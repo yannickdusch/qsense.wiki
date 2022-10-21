@@ -7,8 +7,12 @@ On s'intéresse donc au design d'électroaimant proposé dans la publication de 
 ![Électroaimant](https://user-images.githubusercontent.com/92740883/197227287-72475d00-6e74-417d-b2ca-0285cd8c13ef.PNG)
 
 
-Ce modèle, prévu à l'origine pour faire se déplacer des objets magnétiques, doit pouvoir intégrer le montage en laissant de la place à l'antenne et au diamant au milieu ainsi qu'à la tête de microscope qui vient s'insérer par le haut.
+Ce modèle, prévu à l'origine pour faire se déplacer des objets magnétiques, doit pouvoir intégrer le montage en laissant de la place à l'antenne et au diamant au milieu ainsi qu'à la tête de microscope qui viendra s'insérer par le haut.
 
-**I] Simulations**
+**I] Description de l'électroaimant**
+
+Ce design comporte huit bobines de cuivre possédant un cœur en fer qui se répartissent dans les huit sommets d'un parallélépipède dont les plans diagonaux sont des carrés. Ces huit bobines sont des cylindres dont les axes pointent vers le centre de la structure (zone où l'on placera l'échantillon).
+
+**II] Simulations**
 
 Afin de comprendre comment se comporte le champ magnétique dans la zone d'intérêt, on procède en amont à des simulations sur le logiciel _Comsol Multiphysics_.
