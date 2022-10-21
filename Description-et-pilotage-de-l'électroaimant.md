@@ -8,3 +8,7 @@ On s'intéresse donc au design d'électroaimant proposé dans la publication de 
 
 
 Ce modèle, prévu à l'origine pour faire se déplacer des objets magnétiques, doit pouvoir intégrer le montage en laissant de la place à l'antenne et au diamant au milieu ainsi qu'à la tête de microscope qui vient s'insérer par le haut.
+
+**I] Simulations**
+
+Afin de comprendre comment se comporte le champ magnétique dans la zone d'intérêt, on procède en amont à des simulations sur le logiciel _Comsol Multiphysics_.
