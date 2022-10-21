@@ -29,3 +29,8 @@ Afin de produire un champ magnétique homogène orienté selon un angle φ (en r
 - I2 = I*cos(φ + π/4)
 - I3 = I*cos(φ - π/4)
 - I4 = I*cos(φ - 3π/4)
+
+
+**III] Évaluation du champ magnétique**
+
+Afin de garantir l'homogénéité du champ produit dans la zone de travail, on doit trouver un critère qui puisse permettre d'évaluer cette homogénéité. Ainsi, en fonction des dimensions de la région d'intérêt, on va définir une marge d'erreur acceptable pour laquelle on veut que le champ entre deux points de cette région ne diffère pas d'au plus cette marge. Si on considère le champ magnétique en deux points de l'espace (grandeurs vectorielles), on peut par exemple considérer la norme du vecteur différence et vérifier qu'elle reste inférieure à la marge d'erreur fixée.
