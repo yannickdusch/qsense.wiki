@@ -19,7 +19,7 @@ Afin de comprendre comment se comporte le champ magnétique dans la zone d'inté
 
 En premier lieu, on simule en 2D les quatre bobines appartenant à un même plan diagonal (modèle présenté ci-dessous). Les dimensions de la structure (côté _L_ du carré) et des bobines (longueurs _h__ et _l_ et diamètres _w_ et _c_ du cœur et de la bobine) sont passées en paramètres globaux. On paramètre également l'intensité des quatre courants mis en jeu. Les bobines (cuivre, cœur en fer) sont placées dans de l'air. On définit un domaine infini aux abords de la région simulée. 
 
-![image](https://user-images.githubusercontent.com/92740883/197481971-7e36b722-795f-46e3-ba13-2618c065a784.png)
+![Simu2D_électroaimant](https://user-images.githubusercontent.com/92740883/197492676-c6e7d2ba-9c11-4dad-ab1d-9ee673e8b49e.PNG)
 
 
 Cette première simulation permet de comprendre comment coupler l'intensité des courants alimentant les quatre bobines d'un même plan diagonal pour pouvoir contrôler l'orientation du champ dans ce plan. Ci-dessous on introduit les paramètres considérés pour définir l'orientation du champ dans le plan y-z (même démarche dans le plan x-z).
