@@ -53,7 +53,7 @@ On réalise ensuite une simulation en trois dimensions avec les mêmes considér
 
 ![image](https://user-images.githubusercontent.com/92740883/197526750-3400ca05-66ac-4f22-8cef-32374d9b9b8c.png)
 
-Pour des raisons pratiques, on décide de passer en coordonnées sphériques pour la description et le contrôle du champ magnétique dans l'espace. Ainsi, le champ (vectoriel) en un point peut être défini par ses coordonnées (B,θ,φ) où B est son intensité (sa norme), θ son angle par rapport à l'axe vertical (z) et φ l'angle de son projeté sur le plan x-y par rapport à l'axe (x).
+Pour des raisons pratiques, on décide de passer en coordonnées sphériques pour la description et le contrôle du champ magnétique dans l'espace. Ainsi, le champ (vectoriel) en un point peut être défini par ses coordonnées (B,θ,φ) où B est son intensité (sa norme), θ son angle (en radians) par rapport à l'axe vertical (z) et φ l'angle (en radians) de son projeté sur le plan x-y par rapport à l'axe (x).
 
 **III] Évaluation du champ magnétique**
 
