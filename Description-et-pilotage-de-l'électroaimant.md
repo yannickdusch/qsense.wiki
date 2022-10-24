@@ -39,12 +39,20 @@ Afin de produire un champ magnétique homogène orienté selon un angle φ (en r
 > - I3' = I'*cos(Ψ - π/4)
 > - I4' = I'*cos(Ψ - 3π/4)
 
-À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; φ = π/2. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. 
+À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; φ = π/2 et I = 1 A. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
 
 ![image](https://user-images.githubusercontent.com/92740883/197482900-13bb80be-f9dd-46e5-9b7b-819dd0b3bd36.png)
 
 
-On réalise ensuite une simulation en trois dimensions avec les mêmes considérations. Les effets observés dans les deux plans diagonaux perpendiculaires sont ajoutés l'un à l'autre. Le passage en 3D permet de comprendre comment définir les courants dans les huit bobines pour pouvoir contrôler l'orientation du champ dans l'espace (définie par les deux angles φ et Ψ).
+On réalise ensuite une simulation en trois dimensions avec les mêmes considérations. Les effets observés dans les deux plans diagonaux perpendiculaires sont ajoutés l'un à l'autre. Le passage en 3D permet de comprendre comment définir les courants dans les huit bobines pour pouvoir contrôler l'orientation du champ dans l'espace (définie pour l'instant par les deux angles φ et Ψ). On y (re)définit les paramètres géométriques suivants : 
+- _L_ : dimension caractéristique de la structure (hauteur du parallélépipède)
+- _l_ : longueur des bobines
+- _l__ : longueur des cœurs de bobines
+- _rex_ : rayon externe des bobines
+- _rin_ : rayon interne des bobines (rayon des cœurs)
+
+![image](https://user-images.githubusercontent.com/92740883/197526750-3400ca05-66ac-4f22-8cef-32374d9b9b8c.png)
+
 
 **III] Évaluation du champ magnétique**
 
