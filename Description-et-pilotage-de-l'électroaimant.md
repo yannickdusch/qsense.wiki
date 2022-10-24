@@ -27,7 +27,7 @@ Cette première simulation permet de comprendre comment coupler l'intensité des
 ![Champ bobines plan yz](https://user-images.githubusercontent.com/92740883/197536528-6cd16a23-0dd3-49ac-8462-26a1789a4a74.png)
 
 
-Afin de produire un champ magnétique homogène orienté selon un angle α (en radians) par rapport à l'axe y, on peut appliquer aux bobines des courants continus d'intensités égales à (I étant une amplitude fixée pour le problème) : 
+Afin de produire un champ magnétique homogène orienté selon un angle α (en radians) par rapport à l'axe (y), on peut appliquer aux bobines des courants continus d'intensités égales à (I étant une amplitude fixée pour le problème) : 
 - I1 = I*cos(α + 3π/4)
 - I2 = I*cos(α + π/4)
 - I3 = I*cos(α - π/4)
@@ -53,6 +53,7 @@ On réalise ensuite une simulation en trois dimensions avec les mêmes considér
 
 ![image](https://user-images.githubusercontent.com/92740883/197526750-3400ca05-66ac-4f22-8cef-32374d9b9b8c.png)
 
+Pour des raisons pratiques, on décide de passer en coordonnées sphériques pour la description et le contrôle du champ magnétique dans l'espace. Ainsi, le champ (vectoriel) en un point peut être défini par ses coordonnées (B,θ,φ) où B est son intensité (sa norme), θ son angle par rapport à l'axe vertical (z) et φ l'angle de son projeté sur le plan x-y par rapport à l'axe (x).
 
 **III] Évaluation du champ magnétique**
 
