@@ -57,6 +57,17 @@ Pour des raisons pratiques, on décide de passer en coordonnées sphériques pou
 
 ![Coordonnées sphériques champ](https://user-images.githubusercontent.com/92740883/197601102-2c36f29d-57eb-45a0-a37b-4f94d4b2c173.png)
 
+Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux huit bobines pour générer un champ dans la direction voulue. Après calcul, on trouve : 
+- Ix1 = -I*[sin(φ)*sin(θ) + cos(θ)/√2]
+- Ix2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
+- Ix3 = I*[sin(φ)*sin(θ) + cos(θ)/√2]
+- Ix4 = -I*[sin(φ)*sin(θ) - cos(θ)/√2]
+- Iy1 = I*[cos(φ)*sin(θ) - cos(θ)/√2]
+- Iy2 = -I*[cos(φ)*sin(θ) + cos(θ)/√2]
+- Iy3 = -I*[cos(φ)*sin(θ) - cos(θ)/√2]
+- Iy4 = I*[cos(φ)*sin(θ) + cos(θ)/√2]
+
+où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
 
 **III] Évaluation du champ magnétique**
 
