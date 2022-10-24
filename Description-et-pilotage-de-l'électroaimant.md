@@ -17,7 +17,10 @@ Ce design comporte huit bobines de cuivre (avec cœur en fer) qui se répartisse
 
 Afin de comprendre comment se comporte le champ magnétique dans la zone d'intérêt, on procède en amont à des simulations sur le logiciel _Comsol Multiphysics_.
 
-En premier lieu, on simule en 2D les quatre bobines appartenant à un même plan diagonal.
+En premier lieu, on simule en 2D les quatre bobines appartenant à un même plan diagonal (modèle présenté ci-dessous). Les dimensions de la structure (côté _L_ du carré) et des bobines (longueurs _h__ et _l_ et diamètres _w_ et _c_ du cœur et de la bobine) sont passées en paramètres globaux. On paramètre également l'intensité des quatre courants mis en jeu. Les bobines (cuivre, cœur en fer) sont placées dans de l'air. On définit un domaine infini aux abords de la région simulée. 
+
+![image](https://user-images.githubusercontent.com/92740883/197481971-7e36b722-795f-46e3-ba13-2618c065a784.png)
+
 
 Cette première simulation permet de comprendre comment coupler l'intensité des courants alimentant les quatre bobines d'un même plan diagonal pour pouvoir contrôler l'orientation du champ dans ce plan. Ci-dessous on introduit les paramètres considérés pour définir l'orientation du champ dans le plan y-z (même démarche dans le plan x-z).
 
@@ -30,11 +33,16 @@ Afin de produire un champ magnétique homogène orienté selon un angle φ (en r
 - I3 = I*cos(φ - π/4)
 - I4 = I*cos(φ - 3π/4)
 
-De même, dans le plan x-z, où l'orientation serait définie par un angle Ψ (en radians) par rapport à l'axe (-x), on a des courants définis tels que : 
-- I1' = I'*cos(Ψ + 3π/4)
-- I2' = I'*cos(Ψ + π/4)
-- I3' = I'*cos(Ψ - π/4)
-- I4' = I'*cos(Ψ - 3π/4)
+> De même, dans le plan x-z, où l'orientation serait définie par un angle Ψ (en radians) par rapport à l'axe (-x), on a des courants définis tels que : 
+> - I1' = I'*cos(Ψ + 3π/4)
+> - I2' = I'*cos(Ψ + π/4)
+> - I3' = I'*cos(Ψ - π/4)
+> - I4' = I'*cos(Ψ - 3π/4)
+
+À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; φ = π/2. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. 
+
+![image](https://user-images.githubusercontent.com/92740883/197482900-13bb80be-f9dd-46e5-9b7b-819dd0b3bd36.png)
+
 
 **III] Évaluation du champ magnétique**
 
