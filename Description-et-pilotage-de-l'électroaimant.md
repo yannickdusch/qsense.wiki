@@ -69,6 +69,8 @@ Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux h
 
 où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
 
+En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I et ne dépend pas de θ et φ. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant la seule valeur de I (et éventuellement les paramètres géométriques).
+
 **III] Évaluation du champ magnétique**
 
 Afin de garantir l'homogénéité du champ produit dans la zone de travail, on doit trouver un critère qui puisse permettre d'évaluer cette homogénéité. Ainsi, en fonction des dimensions de la région d'intérêt, on va définir une marge d'erreur acceptable pour laquelle on veut que le champ entre deux points de cette région ne diffère pas d'au plus cette marge. Si on considère le champ magnétique en deux points de l'espace (grandeurs vectorielles), on peut par exemple considérer la norme du vecteur différence et vérifier qu'elle reste inférieure à la marge d'erreur fixée.
