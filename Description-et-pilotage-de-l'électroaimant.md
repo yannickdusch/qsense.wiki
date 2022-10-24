@@ -15,7 +15,7 @@ Ce design comporte huit bobines de cuivre (avec cœur en fer) qui se répartisse
 
 **II] Simulations**
 
-Afin de comprendre comment se comporte le champ magnétique dans la zone d'intérêt, on procède en amont à des simulations sur le logiciel _Comsol Multiphysics_.
+Afin de comprendre comment se comporte le champ magnétique dans la zone d'intérêt, on procède en amont à des simulations sur le logiciel _Comsol Multiphysics_. On travaille en solution statique avec le module "_AC/DC | Magnetic Fields (mf)_".
 
 En premier lieu, on simule en 2D les quatre bobines appartenant à un même plan diagonal (modèle présenté ci-dessous). Les dimensions de la structure (côté _L_ du carré) et des bobines (longueurs _h__ et _l_ et diamètres _w_ et _c_ du cœur et de la bobine) sont passées en paramètres globaux. On paramètre également l'intensité des quatre courants mis en jeu. Les bobines (cuivre, cœur en fer) sont placées dans de l'air. On définit un domaine infini aux abords de la région simulée. 
 
@@ -44,6 +44,13 @@ Afin de produire un champ magnétique homogène orienté selon un angle φ (en r
 ![image](https://user-images.githubusercontent.com/92740883/197482900-13bb80be-f9dd-46e5-9b7b-819dd0b3bd36.png)
 
 
+On réalise ensuite une simulation en trois dimensions avec les mêmes considérations. Les effets observés dans les deux plans diagonaux perpendiculaires sont ajoutés l'un à l'autre. Le passage en 3D permet de comprendre comment définir les courants dans les huit bobines pour pouvoir contrôler l'orientation du champ dans l'espace (définie par les deux angles φ et Ψ).
+
 **III] Évaluation du champ magnétique**
 
 Afin de garantir l'homogénéité du champ produit dans la zone de travail, on doit trouver un critère qui puisse permettre d'évaluer cette homogénéité. Ainsi, en fonction des dimensions de la région d'intérêt, on va définir une marge d'erreur acceptable pour laquelle on veut que le champ entre deux points de cette région ne diffère pas d'au plus cette marge. Si on considère le champ magnétique en deux points de l'espace (grandeurs vectorielles), on peut par exemple considérer la norme du vecteur différence et vérifier qu'elle reste inférieure à la marge d'erreur fixée.
+
+Dans cette section, on s'intéresse à plusieurs choses : 
+- l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
+- l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
+- l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
