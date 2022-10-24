@@ -27,24 +27,24 @@ Cette première simulation permet de comprendre comment coupler l'intensité des
 ![Champ bobines plan yz](https://user-images.githubusercontent.com/92740883/197263690-306f42d9-5aa8-4051-bb02-0beabc2e78f4.png)
 
 
-Afin de produire un champ magnétique homogène orienté selon un angle φ (en radians) par rapport à l'axe y, on peut appliquer aux bobines des courants continus d'intensités égales à (I étant une amplitude fixée pour le problème) : 
-- I1 = I*cos(φ + 3π/4)
-- I2 = I*cos(φ + π/4)
-- I3 = I*cos(φ - π/4)
-- I4 = I*cos(φ - 3π/4)
+Afin de produire un champ magnétique homogène orienté selon un angle α (en radians) par rapport à l'axe y, on peut appliquer aux bobines des courants continus d'intensités égales à (I étant une amplitude fixée pour le problème) : 
+- I1 = I*cos(α + 3π/4)
+- I2 = I*cos(α + π/4)
+- I3 = I*cos(α - π/4)
+- I4 = I*cos(α - 3π/4)
 
-> De même, dans le plan x-z, où l'orientation serait définie par un angle Ψ (en radians) par rapport à l'axe (-x), on a des courants définis tels que : 
-> - I1' = I'*cos(Ψ + 3π/4)
-> - I2' = I'*cos(Ψ + π/4)
-> - I3' = I'*cos(Ψ - π/4)
-> - I4' = I'*cos(Ψ - 3π/4)
+> De même, dans le plan x-z, où l'orientation serait définie par un angle β (en radians) par rapport à l'axe (-x), on a des courants définis tels que : 
+> - I1' = I'*cos(β + 3π/4)
+> - I2' = I'*cos(β + π/4)
+> - I3' = I'*cos(β - π/4)
+> - I4' = I'*cos(β - 3π/4)
 
-À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; φ = π/2 et I = 1 A. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
+À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; α = π/2 et I = 1 A. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
 
 ![image](https://user-images.githubusercontent.com/92740883/197482900-13bb80be-f9dd-46e5-9b7b-819dd0b3bd36.png)
 
 
-On réalise ensuite une simulation en trois dimensions avec les mêmes considérations. Les effets observés dans les deux plans diagonaux perpendiculaires sont ajoutés l'un à l'autre. Le passage en 3D permet de comprendre comment définir les courants dans les huit bobines pour pouvoir contrôler l'orientation du champ dans l'espace (définie pour l'instant par les deux angles φ et Ψ). On y (re)définit les paramètres géométriques suivants : 
+On réalise ensuite une simulation en trois dimensions avec les mêmes considérations. Les effets observés dans les deux plans diagonaux perpendiculaires sont ajoutés l'un à l'autre. Le passage en 3D permet de comprendre comment définir les courants dans les huit bobines pour pouvoir contrôler l'orientation du champ dans l'espace (définie pour l'instant par les deux angles α et β). On y (re)définit les paramètres géométriques suivants : 
 - _L_ : dimension caractéristique de la structure (hauteur du parallélépipède)
 - _l_ : longueur des bobines
 - _l__ : longueur des cœurs de bobines
