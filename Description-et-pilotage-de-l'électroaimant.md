@@ -57,7 +57,7 @@ Pour des raisons pratiques, on décide de passer en coordonnées sphériques pou
 
 ![Coordonnées sphériques champ](https://user-images.githubusercontent.com/92740883/197601102-2c36f29d-57eb-45a0-a37b-4f94d4b2c173.png)
 
-Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux huit bobines pour générer un champ dans la direction voulue. Après calcul, on trouve : 
+Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux huit bobines pour générer un champ dans la direction voulue. En partant des conditions aux limites, on extrapole pour trouver : 
 - Ix1 = -I*[sin(φ)*sin(θ) + cos(θ)/√2]
 - Ix2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
 - Ix3 = I*[sin(φ)*sin(θ) + cos(θ)/√2]
