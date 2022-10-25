@@ -69,7 +69,9 @@ Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux h
 
 où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
 
-En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I et ne dépend pas de θ et φ. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant la seule valeur de I (et éventuellement les paramètres géométriques).
+En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I et ne dépend pas de θ et φ. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant la seule valeur de I (et éventuellement les paramètres géométriques). Voir démonstration ci-dessous.
+
+[Démonstration.pdf](https://github.com/yannickdusch/qsense/files/9858822/Demonstration.B.ne.depend.pas.de.theta.et.phi.pdf)
 
 **III] Évaluation du champ magnétique**
 
