@@ -69,6 +69,11 @@ Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux h
 
 où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
 
+Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ = 12 cm ; _l_ = 5 cm ; _l__ = 6 cm ; _rex_ = 1,2 cm ; _rin_ = 0,6 cm ; θ = π/2 ; φ = 0 et I = 1 A. Son affichés les lignes de champ (en gris) ainsi que la densité de flux magnétique (champ vectoriel rouge).
+
+![image](https://user-images.githubusercontent.com/92740883/197772006-484c5554-dc90-4b20-b688-6256bf252dc2.png)
+
+
 En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I et ne dépend pas de θ et φ. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant la seule valeur de I (et éventuellement les paramètres géométriques). Voir démonstration ci-dessous.
 
 [Démonstration.pdf](https://github.com/yannickdusch/qsense/files/9858822/Demonstration.B.ne.depend.pas.de.theta.et.phi.pdf)
