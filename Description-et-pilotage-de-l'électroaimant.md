@@ -69,7 +69,7 @@ Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux h
 
 où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
 
-Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ = 12 cm ; _l_ = 5 cm ; _l__ = 6 cm ; _rex_ = 1,2 cm ; _rin_ = 0,6 cm ; θ = π/2 ; φ = 0 et I = 1 A. Son affichés les lignes de champ (en gris) ainsi que la densité de flux magnétique (champ vectoriel rouge).
+Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ = 12 cm ; _l_ = 5 cm ; _l__ = 6 cm ; _rex_ = 1,2 cm ; _rin_ = 0,6 cm ; θ = π/2 ; φ = 0 et I = 1 A. Sont affichées les lignes de champ (en gris) ainsi que la densité de flux magnétique dans la région centrale (champ vectoriel rouge, cube 5x5x5 mm).
 
 ![image](https://user-images.githubusercontent.com/92740883/197772006-484c5554-dc90-4b20-b688-6256bf252dc2.png)
 
