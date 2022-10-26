@@ -39,7 +39,7 @@ Afin de produire un champ magnétique homogène orienté selon un angle α (en r
 > - I3' = I'*cos(β - π/4)
 > - I4' = I'*cos(β - 3π/4)
 
-À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; α = π/2 et I = 1 A. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
+À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; α = π/2 et I = 1 A. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm² affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
 
 ![image](https://user-images.githubusercontent.com/92740883/197482900-13bb80be-f9dd-46e5-9b7b-819dd0b3bd36.png)
 
@@ -69,7 +69,7 @@ Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux h
 
 où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
 
-Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ = 12 cm ; _l_ = 5 cm ; _l__ = 6 cm ; _rex_ = 1,2 cm ; _rin_ = 0,6 cm ; θ = π/2 ; φ = 0 et I = 1 A. Sont affichées les lignes de champ (en gris) ainsi que la densité de flux magnétique dans la région centrale (champ vectoriel rouge, cube 5x5x5 mm).
+Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ = 12 cm ; _l_ = 5 cm ; _l__ = 6 cm ; _rex_ = 1,2 cm ; _rin_ = 0,6 cm ; θ = π/2 ; φ = 0 et I = 1 A. Sont affichées les lignes de champ (en gris) ainsi que la densité de flux magnétique dans la région centrale (champ vectoriel rouge, cube 5x5x5 mm3).
 
 ![image](https://user-images.githubusercontent.com/92740883/197772006-484c5554-dc90-4b20-b688-6256bf252dc2.png)
 
@@ -94,4 +94,4 @@ Dans cette section, on s'intéresse à plusieurs choses :
 
 **IV] Choix des dimensions pour le prototype**
 
-Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Sur l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%).
+Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail (cube de 5x5x5 mm3).
