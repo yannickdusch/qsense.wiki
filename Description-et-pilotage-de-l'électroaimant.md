@@ -85,6 +85,8 @@ Afin de garantir l'homogénéité du champ produit dans la zone de travail, on d
 ![Écart à la moyenne champ](https://user-images.githubusercontent.com/92740883/198035591-40f5e5f8-4661-46cc-b0db-2d6f84eb0821.png)
 
 
+Pour tout point d'évaluation du champ, on calcule la valeur τ = 100*||dB||/||Bmoy|| (taux d'erreur en pourcentage), puis on s'intéresse au maximum de τ sur l'ensemble des points d'évaluation du champ.
+
 Dans cette section, on s'intéresse à plusieurs choses : 
 - l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
 - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
