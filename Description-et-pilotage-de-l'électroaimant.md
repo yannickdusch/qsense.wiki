@@ -82,6 +82,9 @@ En supposant le problème linéaire (i.e. le champ généré au centre du dispos
 
 Afin de garantir l'homogénéité du champ produit dans la zone de travail, on doit trouver un critère qui puisse permettre d'évaluer cette homogénéité. Ainsi, en fonction des dimensions de la région d'intérêt, on va définir une marge d'erreur acceptable pour laquelle on veut que le champ entre deux points de cette région ne diffère pas d'au plus cette marge. Si on considère le champ magnétique en deux points de l'espace (grandeurs vectorielles), on peut par exemple considérer la norme du vecteur différence et vérifier qu'elle reste inférieure à la marge d'erreur fixée.
 
+![Écart à la moyenne champ](https://user-images.githubusercontent.com/92740883/198035591-40f5e5f8-4661-46cc-b0db-2d6f84eb0821.png)
+
+
 Dans cette section, on s'intéresse à plusieurs choses : 
 - l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
 - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
