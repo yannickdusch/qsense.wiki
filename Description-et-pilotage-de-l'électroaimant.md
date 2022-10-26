@@ -85,7 +85,7 @@ Afin de garantir l'homogénéité du champ produit dans la zone de travail, on d
 ![Écart à la moyenne champ](https://user-images.githubusercontent.com/92740883/198035591-40f5e5f8-4661-46cc-b0db-2d6f84eb0821.png)
 
 
-Pour tout point d'évaluation du champ, on calcule la valeur τ = 100*||dB||/||Bmoy|| (taux d'erreur en pourcentage), puis on s'intéresse au maximum de τ sur l'ensemble des points d'évaluation du champ.
+Pour tout point d'évaluation du champ, on calcule la valeur τ = 100*||dB||/||Bmoy|| (taux d'erreur en pourcentage), puis on s'intéresse au maximum de τ sur l'ensemble des points d'évaluation du champ. C'est ce τMAX que l'on veut garder inférieur à la marge fixée.
 
 Dans cette section, on s'intéresse à plusieurs choses : 
 - l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
@@ -94,4 +94,4 @@ Dans cette section, on s'intéresse à plusieurs choses :
 
 **IV] Choix des dimensions pour le prototype**
 
-Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT.
+Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Sur l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%).
