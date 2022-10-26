@@ -91,3 +91,7 @@ Dans cette section, on s'intéresse à plusieurs choses :
 - l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
 - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
 - l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
+
+**IV] Choix des dimensions pour le prototype**
+
+Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT.
