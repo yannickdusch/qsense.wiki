@@ -74,7 +74,7 @@ Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ 
 ![image](https://user-images.githubusercontent.com/92740883/197772006-484c5554-dc90-4b20-b688-6256bf252dc2.png)
 
 
-En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I (en fait au produit N*I, où N est le nombre de spires dans les bobines) et ne dépend pas de θ et φ. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant les seules valeurs de N et I (et éventuellement les paramètres géométriques). Voir démonstration ci-dessous.
+En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I (en fait au produit N*I, où N est le nombre de spires dans les bobines) et ne dépend pas de θ et φ. Voir démonstration ci-dessous. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant la seule valeur de I, en ayant pris soin de choisir de bonnes valeurs pour N et les paramètres géométriques lors de la fabrication pour éviter de devoir travailler avec des valeurs de courant trop grandes.
 
 [Démonstration.pdf](https://github.com/yannickdusch/qsense/files/9858822/Demonstration.B.ne.depend.pas.de.theta.et.phi.pdf)
 
