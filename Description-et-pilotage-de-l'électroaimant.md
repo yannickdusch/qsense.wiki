@@ -102,6 +102,16 @@ Pour chaque simulation, on exporte les données (5x5x5 = 125 points de mesure du
 ![image](https://user-images.githubusercontent.com/92740883/198624282-93fe5db0-6e11-4d22-8c8e-e8a29504fa46.png)
 
 
+De même, à _l__ fixé, l'intensité du champ moyen tend à croître avec _rin_.
+
+![image](https://user-images.githubusercontent.com/92740883/198630840-70c0eb1d-2b4a-47b2-84c3-3e048314e5f5.png)
+
+
+En revanche, l'écart à la moyenne ne semble pas suivre de tendance particulière, hormis croître grossièrement avec _l__.
+
+![image](https://user-images.githubusercontent.com/92740883/198632034-69fc75c4-bc06-4157-a8d7-ee756eff9278.png)
+
+
 **IV] Choix des dimensions pour le prototype**
 
 Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail (cube de 5x5x5 mm3).
