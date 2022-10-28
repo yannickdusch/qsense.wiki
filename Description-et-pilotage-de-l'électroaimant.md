@@ -92,6 +92,10 @@ Dans cette section, on s'intéresse à plusieurs choses :
 - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
 - l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
 
+On réalise une série de simulations pour voir comment évoluent l'intensité du champ moyen et l'écart à la moyenne (τMAX) en fonction des paramètres géométriques _l__ et _rin_. Tous les autres paramètres sont fixés pour l'occasion. 
+> _L_ = 12,0 cm ; _l_ = 5,0 cm ; _rex_ = 1,2 cm ; _N_ = 1000 ; _I_ = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad (champ de direction quelconque)
+
+
 **IV] Choix des dimensions pour le prototype**
 
 Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail (cube de 5x5x5 mm3).
