@@ -95,6 +95,12 @@ Dans cette section, on s'intéresse à plusieurs choses :
 On réalise une série de simulations pour voir comment évoluent l'intensité du champ moyen et l'écart à la moyenne (τMAX) en fonction des paramètres géométriques _l__ et _rin_. Tous les autres paramètres sont fixés pour l'occasion. 
 > _L_ = 12,0 cm ; _l_ = 5,0 cm ; _rex_ = 1,2 cm ; N = 1000 ; I = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad (direction quelconque)
 
+Pour chaque simulation, on exporte les données (5x5x5 = 125 points de mesure du champ dans la zone centrale) au format CSV.
+
+À _rin_ fixé (0,5 cm), on observe notamment que l'intensité du champ moyen et l'écart à la moyenne croissent avec _l__.
+
+![image](https://user-images.githubusercontent.com/92740883/198624282-93fe5db0-6e11-4d22-8c8e-e8a29504fa46.png)
+
 
 **IV] Choix des dimensions pour le prototype**
 
