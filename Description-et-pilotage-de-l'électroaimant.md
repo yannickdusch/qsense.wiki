@@ -93,7 +93,7 @@ Dans cette section, on s'intéresse à plusieurs choses :
 - l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
 
 On réalise une série de simulations pour voir comment évoluent l'intensité du champ moyen et l'écart à la moyenne (τMAX) en fonction des paramètres géométriques _l__ et _rin_. Tous les autres paramètres sont fixés pour l'occasion. 
-> _L_ = 12,0 cm ; _l_ = 5,0 cm ; _rex_ = 1,2 cm ; _N_ = 1000 ; _I_ = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad (champ de direction quelconque)
+> _L_ = 12,0 cm ; _l_ = 5,0 cm ; _rex_ = 1,2 cm ; N = 1000 ; I = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad (direction quelconque)
 
 
 **IV] Choix des dimensions pour le prototype**
