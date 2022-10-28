@@ -80,17 +80,17 @@ En supposant le problème linéaire (i.e. le champ généré au centre du dispos
 
 **III] Évaluation du champ magnétique**
 
+> Dans cette section, on s'intéresse à plusieurs choses : 
+> - l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
+> - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
+> - l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
+
 Afin de garantir l'homogénéité du champ produit dans la zone de travail, on doit trouver un critère qui puisse permettre d'évaluer cette homogénéité. Ainsi, en fonction des dimensions de la région d'intérêt, on va définir une marge d'erreur acceptable pour laquelle on veut que le champ entre deux points de cette région ne diffère pas d'au plus cette marge. Si on considère le champ magnétique en deux points de l'espace (grandeurs vectorielles), on peut par exemple considérer la norme du vecteur différence et vérifier qu'elle reste inférieure à la marge d'erreur fixée.
 
 ![Écart à la moyenne champ](https://user-images.githubusercontent.com/92740883/198035591-40f5e5f8-4661-46cc-b0db-2d6f84eb0821.png)
 
 
 Pour tout point d'évaluation du champ, on calcule la valeur τ = 100*||dB||/||Bmoy|| (taux d'erreur en pourcentage), puis on s'intéresse au maximum de τ sur l'ensemble des points d'évaluation du champ. C'est ce τMAX que l'on veut garder inférieur à la marge fixée.
-
-Dans cette section, on s'intéresse à plusieurs choses : 
-- l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
-- l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
-- l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
 
 On réalise une série de simulations pour voir comment évoluent l'intensité du champ moyen (Bmoy) et l'écart à la moyenne (τMAX) en fonction des paramètres géométriques _l__ et _rin_. Tous les autres paramètres sont fixés pour l'occasion. 
 > _L_ = 12,0 cm ; _l_ = 5,0 cm ; _rex_ = 1,2 cm ; N = 1000 ; I = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad (direction quelconque)
