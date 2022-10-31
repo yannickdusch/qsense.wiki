@@ -81,9 +81,9 @@ En supposant le problème linéaire (i.e. le champ généré au centre du dispos
 **III] Évaluation du champ magnétique**
 
 > Dans cette section, on s'intéresse à plusieurs choses : 
-> - l'intensité du champ moyen dans la zone centrale en fonction de l'intensité I du courant traversant les bobines
 > - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
 > - l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
+> - l'intensité du champ moyen dans la zone centrale en fonction du produit N*I
 
 Afin de garantir l'homogénéité du champ produit dans la zone de travail, on doit trouver un critère qui puisse permettre d'évaluer cette homogénéité. Ainsi, en fonction des dimensions de la région d'intérêt, on va définir une marge d'erreur acceptable pour laquelle on veut que le champ entre deux points de cette région ne diffère pas d'au plus cette marge. Si on considère le champ magnétique en deux points de l'espace (grandeurs vectorielles), on peut par exemple considérer la norme du vecteur différence et vérifier qu'elle reste inférieure à la marge d'erreur fixée.
 
@@ -119,6 +119,15 @@ On fixe maintenant les valeurs de _l__ et _rin_ pour voir comment évoluent Bmoy
 
 
 Bmoy croît linéairement avec _l_. L'intensité du champ moyen augmente lorsque _l_ tend vers _l__. τMAX en revanche ne suit pas de tendance particulière.
+
+
+Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit NxI. On fixe les paramètres géométriques.
+> _L_ = 12,0 cm ; _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; θ = 2π/5 rad ; φ = 5π/12 rad
+
+![image](https://user-images.githubusercontent.com/92740883/199030297-b2315057-0c49-4000-a777-29c49948533b.png)
+
+
+On retrouve bien la dépendance linéaire. On a également représenté τMAX qui reste ici constant.
 
 **IV] Choix des dimensions pour le prototype**
 
