@@ -121,7 +121,7 @@ On fixe maintenant les valeurs de _l__ et _rin_ pour voir comment évoluent Bmoy
 Bmoy croît linéairement avec _l_. L'intensité du champ moyen augmente lorsque _l_ tend vers _l__. τMAX en revanche ne suit pas de tendance particulière.
 
 
-Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit NxI. On fixe les paramètres géométriques.
+Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit N*I. On fixe les paramètres géométriques.
 > _L_ = 12,0 cm ; _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; θ = 2π/5 rad ; φ = 5π/12 rad
 
 ![image](https://user-images.githubusercontent.com/92740883/199030297-b2315057-0c49-4000-a777-29c49948533b.png)
