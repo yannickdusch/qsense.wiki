@@ -92,7 +92,7 @@ Afin de garantir l'homogénéité du champ produit dans la zone de travail, on d
 
 Pour tout point d'évaluation du champ, on calcule la valeur τ = 100*||dB||/||Bmoy|| (taux d'erreur en pourcentage), puis on s'intéresse au maximum de τ sur l'ensemble des points d'évaluation du champ. C'est ce τMAX que l'on veut garder inférieur à la marge fixée.
 
-On réalise une série de simulations pour voir comment évoluent l'intensité du champ moyen (Bmoy) et l'écart à la moyenne (τMAX) en fonction des paramètres géométriques _l__ et _rin_. Tous les autres paramètres sont fixés pour l'occasion. 
+On réalise une série de simulations pour voir comment évoluent l'intensité du champ moyen (Bmoy) et l'écart à la moyenne (τMAX) en fonction des paramètres géométriques _l__ et _rin_. Tous les autres paramètres sont fixés pour l'occasion. On s'arrange pour qu'il n'y ait jamais de contact physique entre les bobines/cœurs de bobines. Le champ risque d'être faussé si l'on ne prend pas ces précautions.
 > _L_ = 12,0 cm ; _l_ = 5,0 cm ; _rex_ = 1,2 cm ; N = 1000 ; I = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad (direction quelconque)
 
 Pour chaque simulation, on exporte les données (5x5x5 = 125 points de mesure du champ dans la zone centrale) au format CSV.
