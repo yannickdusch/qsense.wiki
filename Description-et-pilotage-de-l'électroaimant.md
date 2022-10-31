@@ -112,6 +112,14 @@ En revanche, l'écart à la moyenne ne semble pas suivre de tendance particuliè
 ![image](https://user-images.githubusercontent.com/92740883/198632034-69fc75c4-bc06-4157-a8d7-ee756eff9278.png)
 
 
+On fixe maintenant les valeurs de _l__ et _rin_ pour voir comment évoluent Bmoy et τMAX en fonction de _l_. 
+> _L_ = 12,0 cm ; _l__ = 6,7 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; N = 1000 ; I = 0,5 A ; θ = 2π/5 rad ; φ = 5π/12 rad
+
+![image](https://user-images.githubusercontent.com/92740883/198983651-60fe7c62-b03e-4383-8b75-ded864c69a61.png)
+
+
+Bmoy croît linéairement avec _l_. L'intensité du champ moyen augmente lorsque _l_ tend vers _l__. τMAX en revanche ne suit pas de tendance particulière.
+
 **IV] Choix des dimensions pour le prototype**
 
 Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail (cube de 5x5x5 mm3).
