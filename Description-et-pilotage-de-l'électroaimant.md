@@ -135,7 +135,7 @@ Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ord
 
 > _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; I = 0,8 A ; N = 2000 (soit N*I = 1600 sp.A)
 
-On réalise enfin quelques simulations (avec cette fois 5*5*3 = 75 points d'évaluation du champ) pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une bonne valeur de _L_ pour que le cahier des charges soit respecté.
+On réalise enfin quelques simulations (avec cette fois 5x5x3 = 75 points d'évaluation du champ) pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une bonne valeur de _L_ pour que le cahier des charges soit respecté.
 
 ![image](https://user-images.githubusercontent.com/92740883/200335873-1591b64a-e61b-42b8-b5bf-5eb274ce1b7e.png)
 
