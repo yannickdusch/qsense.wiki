@@ -124,11 +124,20 @@ Bmoy croît linéairement avec _l_. L'intensité du champ moyen augmente lorsque
 Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit N*I. On fixe les paramètres géométriques.
 > _L_ = 12,0 cm ; _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; θ = 2π/5 rad ; φ = 5π/12 rad
 
-![image](https://user-images.githubusercontent.com/92740883/199030297-b2315057-0c49-4000-a777-29c49948533b.png)
+![image](https://user-images.githubusercontent.com/92740883/200340027-4633361d-92db-4264-ace8-1b958605a836.png)
 
 
 On retrouve bien la dépendance linéaire. On a également représenté τMAX qui reste ici constant.
 
 **IV] Choix des dimensions pour le prototype**
 
-Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail. On définit pour cette dernière un cube de 5x5x1 mm3.
+Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail. On définit pour cette dernière un cube de 5x5x1 mm3. À partir des résultats précédents, on fixe les paramètres à des valeurs que l'on juge optimales.
+
+> _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; I = 0,8 A ; N = 2000 (soit N*I = 1600 sp.A)
+
+On réalise enfin quelques simulations pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une bonne valeur de _L_ pour que le cahier des charges soit respecté.
+
+![image](https://user-images.githubusercontent.com/92740883/200335873-1591b64a-e61b-42b8-b5bf-5eb274ce1b7e.png)
+
+
+Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un champ moyen de 22,52 mT pour lequel l'erreur sur l'homogénéité ne dépasse pas 4,38 % dans la région d'intérêt.
