@@ -131,4 +131,4 @@ On retrouve bien la dépendance linéaire. On a également représenté τMAX qu
 
 **IV] Choix des dimensions pour le prototype**
 
-Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail (cube de 5x5x5 mm3).
+Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail. On définit pour cette dernière un cube de 5x5x1 mm3.
