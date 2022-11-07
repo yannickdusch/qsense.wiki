@@ -141,3 +141,5 @@ On réalise enfin quelques simulations (avec cette fois 5x5x3 = 75 points d'éva
 
 
 Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un champ moyen de 22,52 mT pour lequel l'erreur sur l'homogénéité ne dépasse pas 4,38 % dans la région d'intérêt.
+
+À noter que le choix de _L_ dépend également des contraintes du montage de l'expérience. Il faut en outre que l'électroaimant contienne assez d'espace libre pour que la tête du microscope puisse être approchée du diamant par le dessus. On veillera donc à ne pas choisir de valeur trop petite pour _L_.
