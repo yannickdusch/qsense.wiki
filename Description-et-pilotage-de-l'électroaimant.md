@@ -107,7 +107,7 @@ De même, à _l__ fixé, l'intensité du champ moyen tend à croître avec _rin_
 ![image](https://user-images.githubusercontent.com/92740883/198630840-70c0eb1d-2b4a-47b2-84c3-3e048314e5f5.png)
 
 
-En revanche, l'écart à la moyenne ne semble pas suivre de tendance particulière, hormis croître grossièrement avec _l__. Il est possible que ce paramètre dépende du maillage utilisé pour chaque simulation.
+En revanche, l'écart à la moyenne ne semble pas suivre de tendance particulière, hormis croître grossièrement avec _l__. Il est possible ici que ce paramètre soit influencé par le maillage de la simulation.
 
 ![image](https://user-images.githubusercontent.com/92740883/198632034-69fc75c4-bc06-4157-a8d7-ee756eff9278.png)
 
