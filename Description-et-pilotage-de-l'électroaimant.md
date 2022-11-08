@@ -39,7 +39,7 @@ Afin de produire un champ magnétique homogène orienté selon un angle α (en r
 > - I3' = I'*cos(β - π/4)
 > - I4' = I'*cos(β - 3π/4)
 
-À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; α = π/2 et I = 1 A. On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm² affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
+À titre d'illustration, on présente ci-dessous les résultats de la simulation pour _L_ = 12 cm ; _c_ = 15*√2 mm ; _w_ = 8 mm ; _l_ = 5 cm ; _h__ = 6 cm ; α = π/2 et I = 1 A. À noter que les paramètres sont fixés arbitrairement pour l'instant (on choisit des valeurs plausibles). On trace les lignes de champs (en gris) ainsi que le champ vectoriel représentatif (en bleu, échelle logarithmique), que l'on vient affiner au centre (zone de 5x5 mm² affichée en rouge). Dans cette zone où l'on viendra placer l'échantillon, le champ généré semble homogène en première approche. L'intensité du champ dépend de I.
 
 ![image](https://user-images.githubusercontent.com/92740883/197482900-13bb80be-f9dd-46e5-9b7b-819dd0b3bd36.png)
 
@@ -121,7 +121,7 @@ On fixe maintenant les valeurs de _l__ et _rin_ pour voir comment évoluent Bmoy
 Bmoy croît linéairement avec _l_. L'intensité du champ moyen augmente lorsque _l_ tend vers _l__. τMAX en revanche ne suit pas de tendance particulière.
 
 
-Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit N*I (exprimé en sp.A [spires.Ampère] pour l'occasion). On fixe les paramètres géométriques.
+On s'intéresse ensuite à l'évolution de Bmoy en fonction du produit N*I (exprimé en sp.A [spires.Ampère] pour l'occasion). On fixe les paramètres géométriques.
 > _L_ = 12,0 cm ; _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; θ = 2π/5 rad ; φ = 5π/12 rad
 
 ![image](https://user-images.githubusercontent.com/92740883/200340027-4633361d-92db-4264-ace8-1b958605a836.png)
@@ -129,17 +129,19 @@ Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit N*I (expri
 
 On retrouve bien la dépendance linéaire. On a également représenté τMAX qui reste ici constant.
 
-**IV] Dimensionnement du prototype**
-
 Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail. On définit pour cette dernière un pavé de 5x5x1 mm3. À partir des résultats précédents, on fixe les paramètres à des valeurs que l'on juge optimales.
 
 > _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; I = 0,8 A ; N = 2000 (soit N*I = 1600 sp.A)
 
-On réalise enfin quelques simulations (avec cette fois 5x5x3 = 75 points d'évaluation du champ) pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une bonne valeur de _L_ pour que le cahier des charges soit respecté.
+On réalise enfin quelques simulations (avec cette fois 5x5x3 = 75 points d'évaluation du champ) pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Considérer une tranche plus fine dans la hauteur (axe (z)) pour la zone d'évaluation du champ permet en outre de diminuer naturellement le τMAX calculé (car si {A} ⊂ {B}, alors τMAXa <= τMAXb). Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une valeur minimale de _L_ assurant le respect de cahier des charges.
 
 ![image](https://user-images.githubusercontent.com/92740883/200335873-1591b64a-e61b-42b8-b5bf-5eb274ce1b7e.png)
 
 
 Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un champ moyen de 22,52 mT pour lequel l'erreur sur l'homogénéité ne dépasse pas 4,38 % dans la région d'intérêt.
 
-À noter que le choix de _L_ dépend également des contraintes du montage de l'expérience. Il faut en outre que l'électroaimant contienne assez d'espace libre pour que la tête du microscope puisse être approchée du diamant par le dessus. On veillera donc à ne pas choisir de valeur trop petite pour _L_.
+À noter que le choix de _L_ dépend également des contraintes du montage de l'expérience. Il faut en outre que l'électroaimant contienne assez d'espace libre pour que la tête du microscope puisse être approchée du diamant par le dessus. On veillera donc à ne pas choisir de valeur trop petite pour _L_ lors de l'étape du dimensionnement.
+
+**IV] Dimensionnement du prototype**
+
+Cette étape doit permettre de déterminer - en tenant compte des caractérisations précédentes - les valeurs réelles des paramètres qui viendront alimenter une ultime simulation et serviront à la fabrication du prototype.
