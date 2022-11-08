@@ -60,14 +60,14 @@ Pour des raisons pratiques, on décide de passer en coordonnées sphériques pou
 Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux huit bobines pour générer un champ dans la direction voulue. En partant des conditions aux limites, on extrapole pour trouver : 
 - Ix1 = -I*[sin(φ)*sin(θ) + cos(θ)/√2]
 - Ix2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
-- Ix3 = I*[sin(φ)*sin(θ) + cos(θ)/√2]
-- Ix4 = -I*[sin(φ)*sin(θ) - cos(θ)/√2]
+- Ix3 = I*[sin(φ)*sin(θ) + cos(θ)/√2] = -Ix1
+- Ix4 = -I*[sin(φ)*sin(θ) - cos(θ)/√2] = -Ix2
 - Iy1 = I*[cos(φ)*sin(θ) - cos(θ)/√2]
 - Iy2 = -I*[cos(φ)*sin(θ) + cos(θ)/√2]
-- Iy3 = -I*[cos(φ)*sin(θ) - cos(θ)/√2]
-- Iy4 = I*[cos(φ)*sin(θ) + cos(θ)/√2]
+- Iy3 = -I*[cos(φ)*sin(θ) - cos(θ)/√2] = -Iy1
+- Iy4 = I*[cos(φ)*sin(θ) + cos(θ)/√2] = -Iy2
 
-où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience.
+où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience. Le fonctionnement par paires de bobines opposées permet de ne travailler qu'avec quatre valeurs d'intensités.
 
 Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ = 12 cm ; _l_ = 5 cm ; _l__ = 6 cm ; _rex_ = 1,2 cm ; _rin_ = 0,6 cm ; θ = π/2 ; φ = 0 et I = 1 A. Sont affichées les lignes de champ (en gris) ainsi que la densité de flux magnétique dans la région centrale (champ vectoriel rouge, cube 5x5x5 mm3).
 
@@ -157,4 +157,4 @@ On peut alors calculer avec une bonne approximation la longueur de fil de cuivre
 
 Sachant que la résistivité du cuivre à 20° vaut ρ = 1,724E-8 Ω.m, on peut calculer la résistance du fil : R = ρ × _f_/(π(_e_/2)²).
 
-La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [W] où i ∈ {Ix1 ; Ix2 ; Ix3 ; Ix4 ; Iy1 ; Iy2 ; Iy3 ; Iy4}.
+La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [W] où i ∈ {Ix1 ; Ix2 ; Ix3 ; Ix4 ; Iy1 ; Iy2 ; Iy3 ; Iy4}. Cette donnée permettra de calculer l'intensité maximale de courant à ne pas dépasser pour ne pas endommager la bobine.
