@@ -76,7 +76,7 @@ Ci-dessous, on montre le résultat de simulation en 3D pour des paramètres _L_ 
 
 En supposant le problème linéaire (i.e. le champ généré au centre du dispositif est proportionnel à la somme des courants circulant dans les huit bobines identiques), on peut montrer que la norme du champ (son intensité B) est proportionnelle à I (en fait au produit N*I, où N est le nombre de spires dans les bobines) et ne dépend pas de θ et φ. Voir démonstration ci-dessous. Ainsi, on peut espérer pouvoir contrôler l'intensité du champ généré en réglant la seule valeur de I, en ayant pris soin de choisir de bonnes valeurs pour N et les paramètres géométriques lors de la fabrication pour éviter de devoir travailler avec des valeurs de courant trop grandes.
 
-[Démonstration.pdf](https://github.com/yannickdusch/qsense/files/9858822/Demonstration.B.ne.depend.pas.de.theta.et.phi.pdf)
+[[Démonstration]](https://github.com/yannickdusch/qsense/files/9858822/Demonstration.B.ne.depend.pas.de.theta.et.phi.pdf)
 
 **III] Évaluation du champ magnétique et caractérisations**
 
@@ -146,4 +146,15 @@ Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un ch
 
 Cette étape doit permettre de déterminer - en tenant compte des caractérisations précédentes - les valeurs réelles des paramètres qui viendront alimenter une ultime simulation et serviront à la fabrication du prototype.
 
-Pour pouvoir dimensionner l'électroaimant, il faut tout d'abord connaître les paramètres de la bobine. Celle-ci est définie par un rayon interne _rin_ (rayon du coeur) ; un rayon externe _rex_ ; une longueur _l_ et une épaisseur de fil _e_. Ces données permettent en l'occurence de calculer le nombre de couches K = (_rex_ - _rin_)/_e_ ; le nombre de rangées M = _l_/_e_ et donc le nombre de tours N = K*M.
+Pour pouvoir dimensionner l'électroaimant, il faut tout d'abord connaître les paramètres de la bobine. Celle-ci est définie par un rayon interne _rin_ (rayon du cœur) ; un rayon externe _rex_ ; une longueur _l_ et une épaisseur de fil _e_. Ces données permettent en l’occurrence de calculer le nombre de couches K = (_rex_ - _rin_)/_e_ ; le nombre de rangées M = _l_/_e_ et donc le nombre de tours N = K*M.
+
+On peut alors calculer avec une bonne approximation la longueur de fil de cuivre _f_ qui constitue une bobine. On a :  _f_ = M × K × 2π(_rin_ + K × _e_/2)
+
+[Démonstration]
+
+![Calcul longueur fil bobine Qsense](https://user-images.githubusercontent.com/92740883/200616720-f71aab86-59cd-46d7-9949-c0defdc8b3c5.png)
+
+
+Sachant que la résistivité du cuivre à 20° vaut ρ = 1,724E-8 Ω.m, on peut calculer la résistance du fil : R = ρ × _f_/(π(_e_/2)²).
+
+La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [W] où i ∈ {Ix1 ; Ix2 ; Ix3 ; Ix4 ; Iy1 ; Iy2 ; Iy3 ; Iy4}.
