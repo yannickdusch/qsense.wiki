@@ -157,4 +157,4 @@ On peut alors calculer avec une bonne approximation la longueur de fil de cuivre
 
 Sachant que la résistivité du cuivre à 20° vaut ρ = 1,724E-8 Ω.m, on peut calculer la résistance du fil : R = ρ × _f_/(π(_e_/2)²).
 
-La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [W] où i ∈ {Ix1 ; Ix2 ; Ix3 ; Ix4 ; Iy1 ; Iy2 ; Iy3 ; Iy4}. Cette donnée permettra de calculer l'intensité maximale de courant à ne pas dépasser pour ne pas endommager la bobine.
+La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [W] où i ∈ {Ix1 ; Ix2 ; Iy1 ; Iy2}. Cette donnée permettra de calculer l'intensité maximale de courant à ne pas dépasser pour ne pas endommager la bobine.
