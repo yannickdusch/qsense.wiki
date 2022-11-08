@@ -145,3 +145,5 @@ Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un ch
 **IV] Dimensionnement du prototype**
 
 Cette étape doit permettre de déterminer - en tenant compte des caractérisations précédentes - les valeurs réelles des paramètres qui viendront alimenter une ultime simulation et serviront à la fabrication du prototype.
+
+Pour pouvoir dimensionner l'électroaimant, il faut tout d'abord connaître les paramètres de la bobine. Celle-ci est définie par un rayon interne _rin_ (rayon du coeur) ; un rayon externe _rex_ ; une longueur _l_ et une épaisseur de fil _e_. Ces données permettent en l'occurence de calculer le nombre de couches K = (_rex_ - _rin_)/_e_ ; le nombre de rangées M = _l_/_e_ et donc le nombre de tours N = K*M.
