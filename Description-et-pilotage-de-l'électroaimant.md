@@ -78,7 +78,7 @@ En supposant le problème linéaire (i.e. le champ généré au centre du dispos
 
 [Démonstration.pdf](https://github.com/yannickdusch/qsense/files/9858822/Demonstration.B.ne.depend.pas.de.theta.et.phi.pdf)
 
-**III] Évaluation du champ magnétique**
+**III] Évaluation du champ magnétique et caractérisations**
 
 > Dans cette section, on s'intéresse à plusieurs choses : 
 > - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
@@ -129,7 +129,7 @@ Enfin, on s'intéresse à l'évolution de Bmoy en fonction du produit N*I (expri
 
 On retrouve bien la dépendance linéaire. On a également représenté τMAX qui reste ici constant.
 
-**IV] Choix des dimensions pour le prototype**
+**IV] Dimensionnement du prototype**
 
 Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ordre de 0 à 50 mT. Pour l'homogénéité, on s'autorise une marge d'erreur de 5% (i.e. on veut τMAX < 5%) sur l'ensemble de la zone de travail. On définit pour cette dernière un pavé de 5x5x1 mm3. À partir des résultats précédents, on fixe les paramètres à des valeurs que l'on juge optimales.
 
