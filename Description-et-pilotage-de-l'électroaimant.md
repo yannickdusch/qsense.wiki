@@ -150,7 +150,7 @@ Pour pouvoir dimensionner l'électroaimant, il faut tout d'abord connaître les 
 
 On peut alors calculer avec une bonne approximation la longueur de fil de cuivre _f_ qui constitue une bobine. On a :  _f_ = M × K × 2π(_rin_ + K × _e_/2)
 
-[Démonstration]
+[[Démonstration]](https://github.com/yannickdusch/qsense/files/9965860/Calcul.de.la.longueur.du.fil.constituant.la.bobine.pdf)
 
 ![Calcul longueur fil bobine Qsense](https://user-images.githubusercontent.com/92740883/200616720-f71aab86-59cd-46d7-9949-c0defdc8b3c5.png)
 
