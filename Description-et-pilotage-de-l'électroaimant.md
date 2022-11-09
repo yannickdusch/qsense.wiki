@@ -142,7 +142,10 @@ Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un ch
 
 À noter que le choix de _L_ dépend également des contraintes du montage de l'expérience. Il faut en outre que l'électroaimant contienne assez d'espace libre pour que la tête du microscope puisse être approchée du diamant par le dessus. On veillera donc à ne pas choisir de valeur trop petite pour _L_ lors de l'étape du dimensionnement.
 
-On réalise enfin de nouvelles simulations pour caractériser le champ selon la forme des cœurs de bobine (chanfrein sur l'arrête circulaire du côté pointant vers le centre). On introduit pour cela un paramètre _c_ décrivant la côte du chanfrein (en mm).
+On réalise enfin de nouvelles simulations pour caractériser le champ selon la forme des cœurs de bobine (chanfrein sur l'arrête circulaire du côté pointant vers le centre). On introduit pour cela un paramètre _c_ décrivant la cote du chanfrein (en mm).
+
+![Cote chanfrein](https://user-images.githubusercontent.com/92740883/200910316-7c9b58dc-399c-45c7-80a4-1b533fe865d3.png)
+
 
 On fixe les autres paramètres de simulation : 
 > _L_ = 13,0 cm ; _l__ = 7,0 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,0 cm ; I = 0,5 A ; N = 3000
@@ -150,7 +153,7 @@ On fixe les autres paramètres de simulation :
 ![image](https://user-images.githubusercontent.com/92740883/200885577-2f21d2cd-76e5-45f2-8c4e-bf3367b629f9.png)
 
 
-Ainsi, on observe que l'intensité du champ moyen diminue lorsque la côte du chanfrein augmente (i.e lorsque la section de la pointe des cœurs de bobine diminue).
+Ainsi, on observe que l'intensité du champ moyen diminue lorsque la cote du chanfrein augmente (i.e. lorsque la section de la pointe des cœurs de bobine diminue).
 
 **IV] Dimensionnement du prototype**
 
