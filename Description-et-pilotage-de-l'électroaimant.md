@@ -161,4 +161,9 @@ La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [
 
 **V] Alimentation**
 
-On a vu que la génération du champ 3D implique l'utilisation de quatre courants (un courant par paire de bobines opposées). En effet, on a trouvé que |Ix3| = |Ix1| ; |Ix4| = |Ix2| ; |Iy3| = |Iy1| et |Iy4| = |Iy2|. On peut donc se limiter à quatre sources de courant indépendantes.
+On a vu que la génération du champ 3D implique l'utilisation de quatre courants (un courant par paire de bobines opposées). En effet, on a trouvé que |Ix3| = |Ix1| ; |Ix4| = |Ix2| ; |Iy3| = |Iy1| et |Iy4| = |Iy2|. On peut donc se limiter à quatre sources de courant indépendantes. On note désormais Ix1 = I1 ; Ix2 = I2 ; Iy1 = I3 et Iy2 = I4, ce qui donne :
+
+- I1 = -I*[sin(φ)*sin(θ) + cos(θ)/√2]
+- I2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
+- I3 = I*[cos(φ)*sin(θ) - cos(θ)/√2]
+- I4 = -I*[cos(φ)*sin(θ) + cos(θ)/√2]
