@@ -167,3 +167,6 @@ On a vu que la génération du champ 3D implique l'utilisation de quatre courant
 - I2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
 - I3 = I*[cos(φ)*sin(θ) - cos(θ)/√2]
 - I4 = -I*[cos(φ)*sin(θ) + cos(θ)/√2]
+
+> et donc : Ix1 = I1 ; Ix2 = I2 ; Ix3 = -I1 ; Ix4 = -I2 ; Iy1 = I3 ; Iy2 = I4 ; Iy3 = -I3 ; Iy4 = -I4
+
