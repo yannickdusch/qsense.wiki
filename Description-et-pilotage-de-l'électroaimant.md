@@ -133,7 +133,7 @@ Pour l'expérience ODMR, on veut pouvoir générer des champs statiques de l'ord
 
 > _l__ = 6,7 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,2 cm ; I = 0,8 A ; N = 2000 (soit N*I = 1600 sp.A)
 
-On réalise enfin quelques simulations (avec cette fois 5x5x3 = 75 points d'évaluation du champ) pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Considérer une tranche plus fine dans la hauteur (axe (z)) pour la zone d'évaluation du champ permet en outre de diminuer naturellement le τMAX calculé (car si {A} ⊂ {B}, alors τMAXa <= τMAXb). Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une valeur minimale de _L_ assurant le respect de cahier des charges.
+On réalise de plus quelques simulations (avec cette fois 5x5x3 = 75 points d'évaluation du champ) pour voir comment évoluent le champ moyen et τMAX en fonction de la dimension principale de la structure : la hauteur _L_. Considérer une tranche plus fine dans la hauteur (axe (z)) pour la zone d'évaluation du champ permet en outre de diminuer naturellement le τMAX calculé (car si {A} ⊂ {B}, alors τMAXa <= τMAXb). Ces résultats, présentés ci-dessous, nous permettent alors de déterminer une valeur minimale de _L_ assurant le respect de cahier des charges.
 
 ![image](https://user-images.githubusercontent.com/92740883/200335873-1591b64a-e61b-42b8-b5bf-5eb274ce1b7e.png)
 
@@ -141,6 +141,16 @@ On réalise enfin quelques simulations (avec cette fois 5x5x3 = 75 points d'éva
 Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un champ moyen de 22,52 mT pour lequel l'erreur sur l'homogénéité ne dépasse pas 4,38 % dans la région d'intérêt.
 
 À noter que le choix de _L_ dépend également des contraintes du montage de l'expérience. Il faut en outre que l'électroaimant contienne assez d'espace libre pour que la tête du microscope puisse être approchée du diamant par le dessus. On veillera donc à ne pas choisir de valeur trop petite pour _L_ lors de l'étape du dimensionnement.
+
+On réalise enfin de nouvelles simulations pour caractériser le champ en fonction de la forme des cœurs (chanfrein au bout). On introduit pour cela un paramètre _c_ décrivant la profondeur du chanfrein en mm.
+
+On fixe les autres paramètres de simulation : 
+> _L_ = 13,0 cm ; _l__ = 7,0 cm ; _l_ = 6,0 cm ; _rin_ = 0,8 cm ; _rex_ = 1,0 cm ; I = 0,5 A ; N = 3000
+
+![image](https://user-images.githubusercontent.com/92740883/200885577-2f21d2cd-76e5-45f2-8c4e-bf3367b629f9.png)
+
+
+Ainsi, l'intensité du champ diminue lorsque la profondeur de chanfrein augmente (i.e la section de la pointe des cœurs de bobine diminue).
 
 **IV] Dimensionnement du prototype**
 
