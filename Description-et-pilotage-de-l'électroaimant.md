@@ -144,7 +144,7 @@ Ainsi, pour _L_ = 13,0 cm (et N*I = 1600 sp.A), on peut espérer générer un ch
 
 On réalise enfin de nouvelles simulations pour caractériser le champ selon la forme des cœurs de bobine (chanfrein sur l'arrête circulaire du côté pointant vers le centre). On introduit pour cela un paramètre _c_ décrivant la cote du chanfrein (en mm).
 
-![Cote chanfrein](https://user-images.githubusercontent.com/92740883/200910316-7c9b58dc-399c-45c7-80a4-1b533fe865d3.png)
+![Cote chanfrein](https://user-images.githubusercontent.com/92740883/200958248-55ff330b-6f9b-4c0d-b586-c4319f80f9ec.png)
 
 
 On fixe les autres paramètres de simulation : 
