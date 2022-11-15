@@ -200,4 +200,6 @@ Ainsi, si le capteur renvoie les composantes Bx, By et Bz pour le champ magnéti
 - BY = - sin(α)Bx - cos(α)By
 - BZ = - Bz
 
-> Remarque : pour des raisons pratiques, on aura a priori α = π/4.
+La norme (intensité) du champ magnétique s'écrit par ailleurs (élevée au carré) : B² = BX² + BY² + BZ² = Bx² + By² + Bz².
+
+> Remarque : pour l'expérience, on travaillera a priori avec α = π/4.
