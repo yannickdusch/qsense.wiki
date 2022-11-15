@@ -183,3 +183,14 @@ On a vu que la génération du champ 3D implique l'utilisation de quatre courant
 
 > et donc : Ix1 = I1 ; Ix2 = I2 ; Ix3 = -I1 ; Ix4 = -I2 ; Iy1 = I3 ; Iy2 = I4 ; Iy3 = -I3 ; Iy4 = -I4
 
+**VI] Contrôle du champ magnétique**
+
+Afin de contrôler le champ magnétique produit au centre de l'électroaimant, on décide d'utiliser un capteur de champ 3 axes à effet Hall (réf. : _MagVector MV2_ de chez _Metrolab_). Ce capteur, avec lequel on communique via une carte _Genuino_, permet de récupérer en temps réel la donnée des trois composantes du champ directement sous l'échantillon et l'antenne (on doit s'assurer ici de rester dans la zone de travail définie plus haut).
+
+Les composantes du champ sont mesurées selon trois axes propres au capteur et définis ci-dessous.
+
+![image](https://user-images.githubusercontent.com/92740883/201928420-76b0e2cf-41a0-411b-a613-ae40a2a82857.png)
+
+Ces trois axes ne sont de fait pas confondus avec ceux qui servent de références pour les coordonnées sphériques définissant les courants. On cherche alors à calculer les valeurs des composantes du champ selon ces derniers.
+
+![Repères électroaimant capteur](https://user-images.githubusercontent.com/92740883/201929305-0d7e7588-2a6d-4b01-97f7-7686726e63a8.png)
