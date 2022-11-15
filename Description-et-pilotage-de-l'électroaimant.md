@@ -203,3 +203,8 @@ Ainsi, si le capteur renvoie les composantes Bx, By et Bz pour le champ magnéti
 La norme (intensité) du champ magnétique s'écrit par ailleurs (élevée au carré) : B² = BX² + BY² + BZ² = Bx² + By² + Bz².
 
 > Remarque : pour l'expérience, on travaillera a priori avec α = π/4.
+
+Pour récupérer la donnée des angles (θ,φ) à partir des valeurs de BX, BY, et BZ (coordonnées sphériques définies dans le repère (X,Y,Z)), on propose les formules suivantes :
+
+![image](https://user-images.githubusercontent.com/92740883/201948683-2c27348f-29f9-44a7-b9f4-6de54eaf363a.png)
+
