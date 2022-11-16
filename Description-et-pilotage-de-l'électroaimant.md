@@ -185,13 +185,13 @@ On a vu que la génération du champ 3D implique l'utilisation de quatre courant
 
 **VI] Contrôle du champ magnétique**
 
-Afin de contrôler le champ magnétique produit au centre de l'électroaimant, on décide d'utiliser un capteur de champ 3 axes à effet Hall (réf. : _MagVector MV2_ de chez _Metrolab_). Ce capteur, avec lequel on communique via une carte _Genuino_, permettra de récupérer en temps réel la donnée des trois composantes du champ directement sous l'échantillon et l'antenne (on doit s'assurer ici de rester dans la zone de travail définie plus haut).
+Afin de contrôler le champ magnétique produit au centre de l'électroaimant, on décide d'utiliser un capteur de champ 3 axes à effet Hall (réf. : _MagVector MV2_ de chez _Metrolab_). Ce capteur, avec lequel on communique via une carte _Genuino_ (_Arduino Uno_) par liaison SPI, permettra de récupérer en temps réel la donnée des trois composantes du champ directement sous l'échantillon et l'antenne (on doit s'assurer ici de rester dans la zone de travail définie plus haut).
 
 Les composantes du champ sont mesurées selon trois axes propres au capteur et définis ci-dessous.
 
 ![image](https://user-images.githubusercontent.com/92740883/201928420-76b0e2cf-41a0-411b-a613-ae40a2a82857.png)
 
-Ces trois axes (x,y,z) ne sont de fait pas confondus avec ceux (X,Y,Z) qui servent de références pour les coordonnées sphériques définissant les courants. On cherche alors à calculer les valeurs des composantes du champ selon ces derniers. On présente ci-dessous les relations liant les repères (x,y,z) et (X,Y,Z).
+Ces trois axes (x,y,z) ne sont de fait pas confondus avec les axes (X,Y,Z) qui servent de références pour les coordonnées sphériques avec lesquelles on a défini les courants. On cherche alors à calculer les valeurs des composantes du champ selon ces derniers. On présente ci-dessous les relations liant les repères (x,y,z) et (X,Y,Z).
 
 ![Repères électroaimant capteur](https://user-images.githubusercontent.com/92740883/201932924-32189cbb-04c2-43c4-aa3b-e74f2e53c24b.png)
 
