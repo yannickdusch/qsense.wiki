@@ -1,1 +1,26 @@
-capteur
+Afin de contrôler le champ magnétique produit au centre de l'électroaimant, on décide d'utiliser un capteur de champ 3 axes à effet Hall (réf. : _MagVector MV2_ de chez _Metrolab_). Ce capteur, avec lequel on communique via une carte _Genuino_ (_Arduino Uno_) par liaison SPI, permettra de récupérer en temps réel la donnée des trois composantes du champ directement sous l'échantillon et l'antenne (on doit s'assurer ici de rester dans la zone de travail définie plus haut).
+
+Les composantes du champ sont mesurées selon trois axes propres au capteur et définis ci-dessous.
+
+![image](https://user-images.githubusercontent.com/92740883/201928420-76b0e2cf-41a0-411b-a613-ae40a2a82857.png)
+
+Ces trois axes (x,y,z) ne sont de fait pas confondus avec les axes (X,Y,Z) qui servent de références pour les coordonnées sphériques avec lesquelles on a défini les courants. On cherche alors à calculer les valeurs des composantes du champ selon ces derniers. On présente ci-dessous les relations liant les repères (x,y,z) et (X,Y,Z).
+
+![Repères électroaimant capteur](https://user-images.githubusercontent.com/92740883/201932924-32189cbb-04c2-43c4-aa3b-e74f2e53c24b.png)
+
+Ainsi, si le capteur renvoie les composantes Bx, By et Bz pour le champ magnétique, on peut récupérer les valeurs de BX, BY et BZ à l'aide des relations : 
+- BX = cos(α)Bx - sin(α)By
+- BY = - sin(α)Bx - cos(α)By
+- BZ = - Bz
+
+La norme (intensité) du champ magnétique s'écrit par ailleurs (élevée au carré) : B² = BX² + BY² + BZ² = Bx² + By² + Bz².
+
+> Remarque : pour l'expérience, on travaillera a priori avec α = π/4.
+
+Pour récupérer la donnée des angles (θ,φ) à partir des valeurs de BX, BY, et BZ (coordonnées sphériques définies dans le repère (X,Y,Z)), on propose les formules suivantes :
+
+![image](https://user-images.githubusercontent.com/92740883/201948683-2c27348f-29f9-44a7-b9f4-6de54eaf363a.png)
+
+**I] Acquisition des données**
+
+On communique avec le capteur via une carte _Genuino_. On propose deux modes d'acquisition des données : un mode continu (1 : le capteur envoie en permanence ses données avec un paramétrage préétabli) et un mode "à la demande" (2 : le capteur n'envoie ses données qu'après avoir reçu la consigne correspondante). On s'inspire des fonctions proposées par _Metrolab_, ainsi que du travail d'Oskar Bjoerkqvist ([github.com/oskarbjo/Metrolab_magvector_scripts](https://github.com/oskarbjo/Metrolab_magvector_scripts)), pour rédiger les codes dataMV2.ino (1) et triggerMV2.ino (2).
