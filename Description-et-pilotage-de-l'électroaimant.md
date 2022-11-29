@@ -208,3 +208,6 @@ Pour récupérer la donnée des angles (θ,φ) à partir des valeurs de BX, BY, 
 
 ![image](https://user-images.githubusercontent.com/92740883/201948683-2c27348f-29f9-44a7-b9f4-6de54eaf363a.png)
 
+**VII] Acquisition des données**
+
+On communique avec le capteur via une carte _Genuino_. On propose deux modes d'acquisition des données : un mode continu (1 : le capteur envoie en permanence ses données avec un paramétrage préétabli) et un mode "à la demande" (2 : le capteur n'envoie ses données qu'après avoir reçu la consigne correspondante). On s'inspire des fonctions proposées par _Metrolab_, ainsi que du travail d'Oskar Bjoerkqvist ([github.com/oskarbjo/Metrolab_magvector_scripts](https://github.com/oskarbjo/Metrolab_magvector_scripts)), pour rédiger les codes dataMV2.ino (1) et triggerMV2.ino (2).
