@@ -23,6 +23,6 @@ Pour récupérer la donnée des angles (θ,φ) à partir des valeurs de BX, BY, 
 
 **I] Communication SPI et acquisition des données sous Arduino**
 
-On communique avec le capteur via une carte _Genuino_. On propose deux modes d'acquisition des données : un mode continu (1 : le capteur envoie en permanence ses données avec un paramétrage préétabli) et un mode "à la demande" (2 : le capteur n'envoie ses données qu'après avoir reçu la consigne correspondante). On s'inspire des fonctions proposées par _Metrolab_, ainsi que du travail d'Oskar Bjoerkqvist ([github.com/oskarbjo/Metrolab_magvector_scripts](https://github.com/oskarbjo/Metrolab_magvector_scripts)), pour rédiger les codes dataMV2.ino (1) et triggerMV2.ino (2).
+On communique avec le capteur via une carte _Genuino_. On propose deux modes d'acquisition des données : un mode continu (1 : le capteur envoie en permanence ses données avec un paramétrage préétabli) et un mode "à la demande" (2 : le capteur n'envoie ses données qu'après avoir reçu la consigne correspondante). On s'inspire des fonctions proposées par _Metrolab_, ainsi que du travail d'Oskar Bjoerkqvist ([github.com/oskarbjo/Metrolab_magvector_scripts](https://github.com/oskarbjo/Metrolab_magvector_scripts)), pour rédiger les codes dataMV2.ino (1) et triggerMV2.ino (2) (cf. dossier [MV2 Arduino](https://github.com/yannickdusch/qsense/tree/main/MV2%20Arduino)).
 
 **II] Traitement des données sous Python**
