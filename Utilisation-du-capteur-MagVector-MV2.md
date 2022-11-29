@@ -33,4 +33,4 @@ L'exploitation du capteur se fait via un programme Python. Une interface permet 
 
 Le programme processMV2.py permet de lire les données envoyées par le capteur, les convertir (coordonnées sphériques) puis les afficher en direct à l'écran  sous la forme d'une fenêtre.
 
-Le programme askMV2.py permet d'envoyer une consigne au capteur via une invite de commande et de recevoir en retour les valeurs du champ.
+Le programme askMV2.py permet d'envoyer une consigne au capteur via une invite de commande et de recevoir en retour les valeurs du champ converties.
