@@ -25,4 +25,6 @@ Pour récupérer la donnée des angles (θ,φ) à partir des valeurs de BX, BY, 
 
 On communique avec le capteur via une carte _Genuino_. On propose deux modes d'acquisition des données : un mode continu (1 : le capteur envoie en permanence ses données avec un paramétrage préétabli) et un mode "à la demande" (2 : le capteur n'envoie ses données qu'après avoir reçu la consigne correspondante). On s'inspire des fonctions proposées par _Metrolab_, ainsi que du travail d'Oskar Bjoerkqvist ([github.com/oskarbjo/Metrolab_magvector_scripts](https://github.com/oskarbjo/Metrolab_magvector_scripts)), pour rédiger les codes dataMV2.ino (1) et triggerMV2.ino (2) (cf. dossier [MV2 Arduino](https://github.com/yannickdusch/qsense/tree/main/MV2%20Arduino)).
 
+Selon la documentation du _MagVector MV2_ (disponible sur [metrolab.com](https://www.metrolab.com/fr/products/magvector-mv2/)), le protocole de communication avec le capteur passe par l'envoie de paquets (bus) de données de 16 bits. Ces paquets définissent alors une commande que le capteur sera en mesure d'interpréter.
+
 **II] Traitement des données sous Python**
