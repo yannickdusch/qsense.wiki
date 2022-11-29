@@ -28,3 +28,9 @@ On communique avec le capteur via une carte _Genuino_. On propose deux modes d'a
 Selon la documentation du _MagVector MV2_ (disponible sur [metrolab.com](https://www.metrolab.com/fr/products/magvector-mv2/)), le protocole de communication avec le capteur passe par l'envoie de paquets (bus) de données de 16 bits. Ces paquets définissent alors une commande que le capteur sera en mesure d'interpréter.
 
 **II] Traitement des données sous Python**
+
+L'exploitation du capteur se fait via un programme Python. Une interface permet à l'utilisateur de recevoir et de traiter les données pour les rendre explicites (la carte _Genuino_ ne transmet que des valeurs binaires proportionnelles au champ).
+
+Le programme processMV2.py permet de lire les données envoyées par le capteur, les convertir (coordonnées sphériques) puis les afficher en direct à l'écran  sous la forme d'une fenêtre.
+
+Le programme askMV2.py permet d'envoyer une consigne au capteur via une invite de commande et de recevoir en retour les valeurs du champ.
