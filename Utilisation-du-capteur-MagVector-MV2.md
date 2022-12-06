@@ -38,4 +38,4 @@ Le programme processMV2.py permet de lire les données envoyées par le capteur,
 
 Le programme askMV2.py permet d'envoyer une consigne au capteur via une invite de commande et de recevoir en retour les valeurs du champ converties. On se sert des coefficients (sensibilité et compensation en mode digital/analogique) fournis par la documentation du capteur pour réaliser ces conversions.
 
-Le programme MF3Dplot.py permet d'afficher en direct le champ magnétique sous forme d'un vecteur. Sa projection sur le plan (x-y) est aussi affichée.
+Le programme MF3Dplot.py permet d'afficher en direct le champ magnétique sous forme d'un vecteur à trois dimensions. Sa projection sur le plan (x-y) est aussi affichée.
