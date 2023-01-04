@@ -58,14 +58,14 @@ Pour des raisons pratiques, on décide de passer en coordonnées sphériques pou
 ![Coordonnées sphériques champ](https://user-images.githubusercontent.com/92740883/197601102-2c36f29d-57eb-45a0-a37b-4f94d4b2c173.png)
 
 Sous ces coordonnées, on définit alors les courants qu'il faut appliquer aux huit bobines pour générer un champ dans la direction voulue. En partant des conditions aux limites, on extrapole pour trouver : 
-- Ix1 = -I*[sin(φ)*sin(θ) + cos(θ)/√2]
-- Ix2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
-- Ix3 = I*[sin(φ)*sin(θ) + cos(θ)/√2] = -Ix1
-- Ix4 = -I*[sin(φ)*sin(θ) - cos(θ)/√2] = -Ix2
-- Iy1 = I*[cos(φ)*sin(θ) - cos(θ)/√2]
-- Iy2 = -I*[cos(φ)*sin(θ) + cos(θ)/√2]
-- Iy3 = -I*[cos(φ)*sin(θ) - cos(θ)/√2] = -Iy1
-- Iy4 = I*[cos(φ)*sin(θ) + cos(θ)/√2] = -Iy2
+- Ix1 = -I*[sin(φ)*sin(θ) + cos(θ)/2]
+- Ix2 = I*[sin(φ)*sin(θ) - cos(θ)/2]
+- Ix3 = I*[sin(φ)*sin(θ) + cos(θ)/2] = -Ix1
+- Ix4 = -I*[sin(φ)*sin(θ) - cos(θ)/2] = -Ix2
+- Iy1 = I*[cos(φ)*sin(θ) - cos(θ)/2]
+- Iy2 = -I*[cos(φ)*sin(θ) + cos(θ)/2]
+- Iy3 = -I*[cos(φ)*sin(θ) - cos(θ)/2] = -Iy1
+- Iy4 = I*[cos(φ)*sin(θ) + cos(θ)/2] = -Iy2
 
 où Ixi désigne le courant traversant la bobine i du plan de normale l'axe (x) et Iyj désigne le courant traversant la bobine j du plan de normale l'axe (y). I est une intensité constante fixée pour l'expérience. Le fonctionnement par paires de bobines opposées permet de ne travailler qu'avec quatre valeurs d'intensités.
 
@@ -176,10 +176,10 @@ La puissance dissipée par effet joule dans une bobine vaut alors P = R × i² [
 
 On a vu que la génération du champ 3D implique l'utilisation de quatre courants (un courant par paire de bobines opposées). En effet, on a trouvé que |Ix3| = |Ix1| ; |Ix4| = |Ix2| ; |Iy3| = |Iy1| et |Iy4| = |Iy2|. On peut donc se limiter à quatre sources de courant indépendantes. On note désormais Ix1 = I1 ; Ix2 = I2 ; Iy1 = I3 et Iy2 = I4, ce qui donne :
 
-- I1 = -I*[sin(φ)*sin(θ) + cos(θ)/√2]
-- I2 = I*[sin(φ)*sin(θ) - cos(θ)/√2]
-- I3 = I*[cos(φ)*sin(θ) - cos(θ)/√2]
-- I4 = -I*[cos(φ)*sin(θ) + cos(θ)/√2]
+- I1 = -I*[sin(φ)*sin(θ) + cos(θ)/2]
+- I2 = I*[sin(φ)*sin(θ) - cos(θ)/2]
+- I3 = I*[cos(φ)*sin(θ) - cos(θ)/2]
+- I4 = -I*[cos(φ)*sin(θ) + cos(θ)/2]
 
 > et donc : Ix1 = I1 ; Ix2 = I2 ; Ix3 = -I1 ; Ix4 = -I2 ; Iy1 = I3 ; Iy2 = I4 ; Iy3 = -I3 ; Iy4 = -I4
 
