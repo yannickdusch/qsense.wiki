@@ -80,14 +80,7 @@ En supposant le problème linéaire (i.e. le champ généré au centre du dispos
 
 **III] Évaluation du champ magnétique et caractérisations**
 
-On veut tout d'abord vérifier numériquement que la norme du champ au centre reste constante, peu importe la direction dans laquelle on le génère (i.e. B est indépendant de (θ,φ)). On réalise pour cela quelques simulations de champ généré dans différentes directions à I constant (axes (1,0,0) ; (0,1,0) ; (0,0,1) et (-1,-1,-1)). Les résultats sont présentés ci-dessous.
-
-![image](https://user-images.githubusercontent.com/92740883/211019644-af196fac-b4fe-4a6c-8b0a-9b74a497476b.png)
-
-On observe ainsi de légères variations de la valeur de B (valeur du champ au centre de l'électroaimant). Pour s'assurer que la norme ne varie pas avec les angles, on peut éventuellement choisir de la réguler à l'aide d'un correcteur PID. Plus globalement, on va chercher à réguler les trois coordonnées sphériques (B,θ,φ) à l'aide d'un correcteur PID.
-
-
-> Dans la suite, on s'intéresse à plusieurs choses : 
+> Dans cette partie, on s'intéresse à plusieurs choses : 
 > - l'intensité du champ moyen dans la zone centrale en fonction des paramètres géométriques de la structure
 > - l'homogénéité du champ dans la zone centrale en fonction des paramètres géométriques de la structure
 > - l'intensité du champ moyen dans la zone centrale en fonction du produit N*I
@@ -161,6 +154,12 @@ On fixe les autres paramètres de simulation :
 
 
 Ainsi, on observe que l'intensité du champ moyen diminue lorsque la cote du chanfrein augmente (i.e. lorsque la section de la pointe des cœurs de bobine diminue).
+
+On en profite pour vérifier numériquement que la norme du champ au centre reste constante, peu importe la direction dans laquelle on le génère (i.e. B est indépendant de (θ,φ)). On réalise pour cela quelques simulations de champ généré dans différentes directions à I constant (axes (1,0,0) ; (0,1,0) ; (0,0,1) et (-1,-1,-1)). Les résultats sont présentés ci-dessous.
+
+![image](https://user-images.githubusercontent.com/92740883/211019644-af196fac-b4fe-4a6c-8b0a-9b74a497476b.png)
+
+On observe ainsi de légères variations de la valeur de B (valeur du champ au centre de l'électroaimant). Pour s'assurer que la norme ne varie pas avec les angles, on peut éventuellement choisir de la réguler à l'aide d'un correcteur PID. Plus globalement, on va chercher à réguler les trois coordonnées sphériques (B,θ,φ) à l'aide d'un correcteur PID.
 
 **IV] Dimensionnement du prototype**
 
