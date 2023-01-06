@@ -190,3 +190,7 @@ On a vu que la génération du champ 3D implique l'utilisation de quatre courant
 > et donc : Ix1 = I1 ; Ix2 = I2 ; Ix3 = -I1 ; Ix4 = -I2 ; Iy1 = I3 ; Iy2 = I4 ; Iy3 = -I3 ; Iy4 = -I4
 
 **VI] CAO et fabrication**
+
+On propose un modèle de structure simple et aéré fabricable par impression 3D. Les différentes pièces, identiques, peuvent s'emboîter entre elles. L'espace laissé au dessus, en dessous et sur les côtés permet de faire passer des éléments d'optique, des supports, l'échantillon, ainsi que l'antenne et le capteur MV2.
+
+![image](https://user-images.githubusercontent.com/92740883/211026070-2b81da75-aa5f-47ab-b4ec-23497bad4004.png)
