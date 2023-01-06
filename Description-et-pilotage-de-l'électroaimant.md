@@ -195,3 +195,22 @@ On propose un modèle de structure simple et aéré fabricable par impression 3D
 
 ![CAO électroaimant](https://user-images.githubusercontent.com/92740883/211028264-ab7ce2af-ac2b-4175-81fd-d049abd3d851.png)
 
+
+De plus, afin de garantir le maintien des éléments au centre de la structure, on propose un design de support dans lequel on pourra insérer l'antenne (à travers) et le capteur (en butée), et destiné à accueillir l'échantillon de diamant en son centre.
+
+On définit une v1 composée de deux pièces séparée (Dessus/Dessous) pour faciliter l'impression à plat.
+Des studs sont ajoutés aux quatre coins pour prévenir l'encastrement.
+
+![image](https://user-images.githubusercontent.com/92740883/211033710-fa7d3aff-2ff4-4c7d-915e-22eeebf6e74d.png)
+
+
+> Impression 3D le 25/11/22 sur Prusa MK3+ (PLA Silver, remplissage 100%).
+>
+> Remarque : pièces très fines, encastrement impossible sur les studs (trops grossiers à ce niveau d'impression), donc rabotage et fixation avec de la colle forte. Malgré tout, la rigidité est bonne et le maintien des PCB satisfaisant.
+
+On définit une v2 sur laquelle on supprime les studs (surfaces de contacts laissées plates).
+On élargit les deux pièces (+2 mm de chaque côté). Les pièces sont prévues dès la conception pour être fixées avec de la colle forte.
+
+![image](https://user-images.githubusercontent.com/92740883/211034202-1f6b85d0-3c33-4382-8159-f5ec027f8068.png)
+
+
