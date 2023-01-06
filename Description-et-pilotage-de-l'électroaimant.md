@@ -208,6 +208,9 @@ Des studs sont ajoutés aux quatre coins pour prévenir l'encastrement.
 >
 > Remarque : pièces très fines, encastrement impossible sur les studs (trops grossiers à ce niveau d'impression), donc rabotage et fixation avec de la colle forte. Malgré tout, la rigidité est bonne et le maintien des PCB satisfaisant.
 
+![image](https://user-images.githubusercontent.com/92740883/211037917-fcc2f3cf-759b-4397-a96e-c99312ddf513.png)
+
+
 On définit une v2 sur laquelle on supprime les studs (surfaces de contacts laissées plates).
 On élargit les deux pièces (+2 mm de chaque côté). Les pièces sont prévues dès la conception pour être fixées avec de la colle forte.
 
