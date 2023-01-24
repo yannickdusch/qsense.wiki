@@ -3,3 +3,6 @@ Le premier objectif de ce projet est de parvenir à réaliser une simple expéri
 ![Montage 1er ODMR](https://user-images.githubusercontent.com/92740883/214257743-7c6c5585-2810-4884-95d5-33061df58a89.png)
 
 
+Ci-dessous, une image de la toute première courbe obtenue.
+
+![1ers résultats](https://user-images.githubusercontent.com/92740883/214260705-6bd29e32-35e5-4104-932f-9a023eee566c.jpg)
