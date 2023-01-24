@@ -2,6 +2,10 @@ Le premier objectif de ce projet est de parvenir à réaliser une simple expéri
 
 ![Montage 1er ODMR](https://user-images.githubusercontent.com/92740883/214257743-7c6c5585-2810-4884-95d5-33061df58a89.png)
 
+La caractérisation du VCO, réalisée sur un analyseur de spectre et dont on a tiré la courbe ci-après, a permis de pouvoir régler le signal rampe fourni par le générateur de fonctions. On observe ainsi que la fréquence 2,87 GHz est atteinte pour une consigne de 5,3V en entrée du VCO (sous réserve que le circuit soit adapté en impédance).
+
+![image](https://user-images.githubusercontent.com/92740883/214263818-f58ebf88-b6b2-49ae-ade4-f149db340728.png)
+
 
 Ci-dessous, une image de la toute première courbe obtenue.
 
