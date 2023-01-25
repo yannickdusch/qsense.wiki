@@ -7,6 +7,6 @@ La caractérisation du VCO, réalisée sur un analyseur de spectre et dont on a 
 ![image](https://user-images.githubusercontent.com/92740883/214263818-f58ebf88-b6b2-49ae-ade4-f149db340728.png)
 
 
-Ci-dessous, une image de la toute première courbe obtenue.
+Ci-dessous, une image de la toute première courbe obtenue. L'intensité délivrée par le capteur est faible, mais l'on observe bien une baisse de luminosité pour un certain niveau de tension.
 
 ![1ers résultats](https://user-images.githubusercontent.com/92740883/214260705-6bd29e32-35e5-4104-932f-9a023eee566c.jpg)
