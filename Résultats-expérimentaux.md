@@ -10,3 +10,13 @@ La caractérisation du VCO, réalisée sur un analyseur de spectre et dont on a 
 Ci-dessous, une image de la toute première courbe obtenue. L'intensité délivrée par le capteur est faible, mais l'on observe bien une baisse de luminosité pour un certain niveau de tension.
 
 ![1ers résultats](https://user-images.githubusercontent.com/92740883/214260705-6bd29e32-35e5-4104-932f-9a023eee566c.jpg)
+
+
+Si l'on veut augmenter la précision de la mesure, on peut faire en sorte d'amplifier le signal délivré par le détecteur. Ci-dessous, on présente un montage utilisant un modèle de photodétecteur différentiel qui permet de renvoyer un signal amplifiant fortement la différence de mesure entre ses deux capteurs. On utilise ici un picoscope pour pouvoir récupérer des courbes sur un ordinateur.
+
+![Montage ODMR 1 2](https://user-images.githubusercontent.com/92740883/215446419-9c145022-1771-44ef-91ff-ba1baf3d321b.png)
+
+
+On peut vouloir également faire de l'imagerie. En utilisant la caméra ORCA-Flash4.0 V3 de Hamamatsu, on peut observer l'image du diamant luminescent et noter des baisses périodiques d'intensité lumineuse.
+
+![Montage ODMR 1 3](https://user-images.githubusercontent.com/92740883/215446834-b1a15de8-adf1-4768-99d0-d2c5cd577fa3.png)
