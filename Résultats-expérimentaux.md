@@ -20,3 +20,6 @@ Si l'on veut augmenter la précision de la mesure, on peut faire en sorte d'ampl
 On peut vouloir également faire de l'imagerie. En utilisant la caméra ORCA-Flash4.0 V3 de Hamamatsu, on peut observer l'image du diamant luminescent et noter des baisses périodiques d'intensité lumineuse.
 
 ![Montage ODMR 1 3](https://user-images.githubusercontent.com/92740883/215446834-b1a15de8-adf1-4768-99d0-d2c5cd577fa3.png)
+
+
+![Setup_Camera3_reduced](https://user-images.githubusercontent.com/92740883/215707696-8a8cfcc1-b43d-4554-8316-860cea9df7e9.jpg)
