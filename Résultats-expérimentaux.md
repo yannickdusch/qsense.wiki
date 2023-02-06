@@ -12,7 +12,16 @@ Ci-dessous, une image de la toute première courbe obtenue. L'intensité délivr
 ![1ers résultats](https://user-images.githubusercontent.com/92740883/214260705-6bd29e32-35e5-4104-932f-9a023eee566c.jpg)
 
 
-Si l'on veut augmenter la précision de la mesure, on peut faire en sorte d'amplifier le signal délivré par le détecteur. Ci-dessous, on présente un montage utilisant un modèle de photodétecteur différentiel qui permet de renvoyer un signal amplifiant fortement la différence de mesure entre ses deux capteurs. On utilise ici un picoscope pour pouvoir récupérer des courbes sur un ordinateur.
+En utilisant un picoscope (montage ci-dessous), on peut extraire ces courbes avec un ordinateur (logiciel _PicoScope 6_) pour pouvoir ensuite les traiter.
+
+![Montage ODMR 1 1 2](https://user-images.githubusercontent.com/92740883/217030168-adbe18fa-f40f-4250-bd1f-2a954b678251.png)
+
+On obtient alors, toujours à champ nul :
+
+![image](https://user-images.githubusercontent.com/92740883/217030094-21d81762-0110-4074-aeb5-0487c8a726b4.png)
+
+
+Si l'on veut augmenter la précision de la mesure, on peut faire en sorte d'amplifier le signal délivré par le détecteur. Ci-dessous, on présente un montage utilisant un modèle de photodétecteur différentiel qui permet de renvoyer un signal amplifiant fortement la différence de mesure entre ses deux capteurs. On utilise le picoscope pour pouvoir récupérer les courbes sur un ordinateur.
 
 ![Montage ODMR 1 2](https://user-images.githubusercontent.com/92740883/215446419-9c145022-1771-44ef-91ff-ba1baf3d321b.png)
 
