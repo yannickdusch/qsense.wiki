@@ -20,6 +20,14 @@ On obtient alors, toujours à champ nul :
 
 ![image](https://user-images.githubusercontent.com/92740883/217030094-21d81762-0110-4074-aeb5-0487c8a726b4.png)
 
+Si l'on considère la courbe de caractérisation du VCO sur la bande 4-6V (présentée ci-dessous), on peut en extraire l'équation linéaire de la dépendance en tension de la fréquence.
+
+![image](https://user-images.githubusercontent.com/92740883/217292740-91c0db64-5b42-4119-b9d9-98e69005d42c.png)
+
+Ces valeurs permettent alors de convertir les tensions (mesurées par le picoscope) en fréquences et ainsi d'afficher, sur une période, la tension de sortie du photodétecteur en fonction de la fréquence. On réalise au passage une autre acquisition de ce genre, en ajoutant cette fois-ci un champ magnétique externe (de norme inconnue) généré par un aimant permanent. On affiche ci-dessous les deux courbes obtenues.
+
+![image](https://user-images.githubusercontent.com/92740883/217294643-9932bab8-3775-409d-bb44-f0f158c6838e.png)
+
 
 Si l'on veut augmenter la précision de la mesure, on peut faire en sorte d'amplifier le signal délivré par le détecteur. Ci-dessous, on présente un montage utilisant un modèle de photodétecteur différentiel qui permet de renvoyer un signal amplifiant fortement la différence de mesure entre ses deux capteurs. On utilise le picoscope pour pouvoir récupérer les courbes sur un ordinateur.
 
