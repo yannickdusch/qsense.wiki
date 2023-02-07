@@ -20,7 +20,7 @@ On obtient alors, toujours à champ nul :
 
 ![image](https://user-images.githubusercontent.com/92740883/217030094-21d81762-0110-4074-aeb5-0487c8a726b4.png)
 
-Si l'on considère la courbe de caractérisation du VCO sur la bande 4-6V (présentée ci-dessous), on peut en extraire l'équation linéaire de la dépendance en tension de la fréquence.
+Si l'on considère la courbe de caractérisation du VCO sur la bande 4-6V (présentée ci-dessous), on peut en extraire une équation linéaire.
 
 ![image](https://user-images.githubusercontent.com/92740883/217292740-91c0db64-5b42-4119-b9d9-98e69005d42c.png)
 
