@@ -6,4 +6,8 @@ On utilise des petits aimants de récupération, tous de forme cylindrique et de
 
 ![Dimensions aimant permanent](https://user-images.githubusercontent.com/92740883/217580177-7ef36199-7dac-4f76-9124-1983135916e3.png)
 
-L'outil conçu prend la forme d'une pince. Ses extrémités creuses (trous cylindriques dont les dimensions sont celles présentées ci-dessus) viennent accueillir les deux parties de l'aimant. La pince est fabriquée par impression 3D.
+L'outil conçu prend la forme d'une pince. Ses extrémités creuses (trous cylindriques dont les dimensions sont celles présentées ci-dessus) viennent accueillir les deux parties de l'aimant (la partie la plus large venant sur le dessus). La pince est fabriquée par impression 3D.
+
+![image](https://user-images.githubusercontent.com/92740883/217588525-940dfbca-291c-4c55-bfa8-e1e2f2469c10.png)
+
+Le champ généré est dirigé de l'une des parties à l'autre. Une simple pression sur le manche permet de rapprocher les deux côtés, intensifiant le champ qui règne dans la zone d'intérêt, où le champ est supposé parallèle aux faces circulaires des aimants.
