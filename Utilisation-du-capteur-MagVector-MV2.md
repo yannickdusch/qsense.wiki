@@ -11,15 +11,26 @@ Ces trois axes (x,y,z) ne sont de fait pas confondus avec les axes (X,Y,Z) qui s
 Ainsi, si le capteur renvoie les composantes Bx, By et Bz pour le champ magnétique, on peut récupérer les valeurs de BX, BY et BZ à l'aide des relations : 
 - BX = cos(α)Bx - sin(α)By
 - BY = - sin(α)Bx - cos(α)By
-- BZ = - Bz
+- BZ = -Bz
 
 La norme (intensité) du champ magnétique s'écrit par ailleurs (élevée au carré) : B² = BX² + BY² + BZ² = Bx² + By² + Bz².
 
 > Remarque : pour l'expérience, on travaillera a priori avec α = π/4.
 
+Dans le cas d'une utilisation plus rudimentaire (sans électroaimant ; avec un champ externe généré par un aimant permanent), on peut se donner le référentiel suivant : 
+
+![Schéma assemblage PCBs](https://user-images.githubusercontent.com/92740883/217549575-eadc77de-6bfb-41da-96f5-9db147765a7c.png)
+
+
+Ainsi, avec α = -π/2, on a directement : 
+- BX = By
+- BY = Bx
+- BZ = -Bz
+
 Pour récupérer la donnée des angles (θ,φ) à partir des valeurs de BX, BY, et BZ (coordonnées sphériques définies dans le repère (X,Y,Z)), on propose les formules suivantes :
 
 ![image](https://user-images.githubusercontent.com/92740883/201948683-2c27348f-29f9-44a7-b9f4-6de54eaf363a.png)
+
 
 **I] Communication SPI et acquisition des données sous Arduino**
 
