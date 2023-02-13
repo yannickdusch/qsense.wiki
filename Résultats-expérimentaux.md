@@ -4,7 +4,7 @@ Le premier objectif de ce projet est de parvenir à réaliser une simple expéri
 
 La caractérisation du VCO, réalisée sur un analyseur de spectre et dont on a tiré la courbe ci-après, a permis de pouvoir régler le signal rampe fourni par le générateur de fonctions. On remarque ainsi que la fréquence 2,87 GHz est atteinte pour une consigne de 5,3V en entrée du VCO (sous réserve que le circuit soit adapté en impédance). Pour espérer observer une baisse de luminescence, il faut donc générer un signal rampe qui passe par cette valeur. Pour l'expérience, on choisit l'intervalle 4-6V.
 
-![image](https://user-images.githubusercontent.com/92740883/214263818-f58ebf88-b6b2-49ae-ade4-f149db340728.png)
+![image](https://user-images.githubusercontent.com/92740883/218516190-fab1c864-6f2e-4fad-bc38-2599608804c6.png)
 
 
 Ci-dessous, une image de la toute première courbe obtenue. L'intensité délivrée par le capteur est faible, mais l'on observe bien une baisse de luminosité pour un certain niveau de tension.
