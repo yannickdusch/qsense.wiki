@@ -4,7 +4,8 @@ Pour des soucis de praticité, on veut se doter d'un outil qui permette de manip
 
 On utilise des petits aimants de récupération, tous de forme cylindrique et de dimensions quelconques. L'aimant plus gros que l'on crée par assemblage se compose de deux parties dont les dimensions sont présentées ci-dessous.
 
-![Dimensions aimant permanent](https://user-images.githubusercontent.com/92740883/217580177-7ef36199-7dac-4f76-9124-1983135916e3.png)
+![Aimant permanent schéma](https://user-images.githubusercontent.com/92740883/218553012-4a50a445-07ee-4e5c-bd9e-95f240d4acc3.png)
+
 
 L'outil conçu prend la forme d'une pince. Ses extrémités creuses (trous cylindriques dont les dimensions sont celles présentées ci-dessus) viennent accueillir les deux parties de l'aimant (la partie la plus large venant sur le dessus). La pince est fabriquée par impression 3D.
 
