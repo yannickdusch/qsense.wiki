@@ -29,6 +29,13 @@ Ces valeurs permettent alors de convertir les tensions (mesurées par le picosco
 ![image](https://user-images.githubusercontent.com/92740883/217294643-9932bab8-3775-409d-bb44-f0f158c6838e.png)
 
 
+On réalise d'autres essais sur une plage de fréquences plus grande (on élargit la plage de tensions en entrée du VCO à 3-7V). On fait une mesure d'abord sans puis avec champ. Les résultats sont présentés ci-dessous. Des courbes d'interpolation (lorentziennes) sont ajoutées.
+
+![cwodmr_nofield](https://user-images.githubusercontent.com/92740883/218519309-485bc9e7-49c9-4eb5-a22d-40ec910bede8.png)
+
+![cwodmr_field](https://user-images.githubusercontent.com/92740883/218519329-000240a5-f2b1-4712-b3f2-1440d7c8b73e.png)
+
+
 Si l'on veut augmenter la précision de la mesure, on peut faire en sorte d'amplifier le signal délivré par le détecteur. Ci-dessous, on présente un montage utilisant un modèle de photodétecteur différentiel qui permet de renvoyer un signal amplifiant fortement la différence de mesure entre ses deux capteurs. On utilise le picoscope pour pouvoir récupérer les courbes sur un ordinateur.
 
 ![Montage ODMR 1 2](https://user-images.githubusercontent.com/92740883/215446419-9c145022-1771-44ef-91ff-ba1baf3d321b.png)
