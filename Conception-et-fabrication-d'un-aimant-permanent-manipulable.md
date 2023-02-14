@@ -14,7 +14,7 @@ L'outil conçu prend la forme d'une pince. Ses extrémités creuses (trous cylin
 
 Ses dimensions sont présentées ci-dessous.
 
-![Dessin pince aimant](https://user-images.githubusercontent.com/92740883/218512440-04365b06-1c1b-4f3d-9ed3-6dc1a581090d.png)
+![Dessin pince aimant](https://user-images.githubusercontent.com/92740883/218686916-20615176-ce84-47c2-9d21-b55980bd48ae.png)
 
 
 Le champ généré est dirigé de l'une des parties à l'autre. Une simple pression sur le manche permet de rapprocher les deux côtés, intensifiant le champ qui règne dans la zone d'intérêt, où le champ est supposé parallèle aux faces circulaires des aimants. Une rapide simulation (stationnaire 2D, sur _Comsol_) permet de visualiser qualitativement le champ que l'on génère avec un tel aimant. Pour la simulation, on a choisi par défaut le néodyme N35.
