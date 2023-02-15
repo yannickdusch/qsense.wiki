@@ -50,8 +50,8 @@ def create_example_page():
                 ui.label("Page d'exemple")
 ```
 On y définit `create_example_page()`, qui sera importée puis appelée par `main.py` lors du lancement de l'UI.  
-La directive `@ui.page('/example')` permet d'indiquer à l'UI que la fonction suivante ( `example_page(request: Request)` ) n'est à exécuter que lorsque l'utilisateur se connecte sur l'URL `/example`. On indique, au passage, à NiceGUI qu'il faut fournir à la page la requête FastAPI `request` au reste de la fonction (pour pouvoir identifier l'utilisateur)
-On vérifie ensuite si l'utilisateur est connecté ou non, grâce à `is_authenticated(request)` (voir login.py) : si ce n'est pas le cas, on le redirige vers la page d'authentification.
+La directive `@ui.page('/example')` permet d'indiquer à l'UI que la fonction suivante ( `example_page(request: Request)` ) n'est à exécuter que lorsque l'utilisateur se connecte sur l'URL `/example`. On indique, au passage, à NiceGUI qu'il faut fournir à la page la requête FastAPI `request` au reste de la fonction (pour pouvoir identifier l'utilisateur)  
+On vérifie ensuite si l'utilisateur est connecté ou non, grâce à `is_authenticated(request)` (voir login.py) : si ce n'est pas le cas, on le redirige vers la page d'authentification.  
 On rajoute ensuite le thème global à la page (header avec le nom de l'app/menu/titre de page, footer, ...) en important `frame` de `theme.py` ; on indique en argument le titre de page à afficher dans le header, ici, `"Exemple"`, et la requête `request`, pour pouvoir afficher le nom de l'utilisateur dans le footer s'il est connecté.  
   
 On peut enfin rajouter le contenu de la page en elle même, ici, un simple label "Page d'exemple". 
