@@ -7,6 +7,6 @@ Si l'on veut pouvoir contrôler précisément les instants et durées d'émissio
 ![Câblage Switch RF](https://user-images.githubusercontent.com/92740883/215824432-eea0a773-92bc-4e51-a073-19a850dd477b.png)
 
 
-On réalise un test qualitatif du comportement du Switch commandé par le générateur de pulses. On envoie en entrée du Switch un signal sinusoïdal de fréquence arbitraire, et sur la TTL un signal créneau délivré par le PulseBlasterUSB.
+On réalise un test qualitatif du comportement du Switch commandé par un générateur de pulses (PulseBlasterUSB de _SpinCore_). On envoie en entrée du Switch un signal sinusoïdal de fréquence arbitraire délivré par un générateur de fonctions, et sur la TTL un signal créneau délivré par le PulseBlasterUSB. À l'aide d'un picoscope, on observe les signaux en sortie du PulseBlasterUSB (vers TTL, en bleu) et en sortie de Switch (OUT1, en rouge). On observe bien que le Switch est passant lorsque la TTL est au niveau bas (< 0,8 V), et bloquant (signal détourné vers OUT2) lorsque la TTL est au niveau haut (> 2 V).
 
 ![Switch Pulse](https://user-images.githubusercontent.com/92740883/219076368-16c15de7-2673-4165-b860-099137b4d54e.png)
