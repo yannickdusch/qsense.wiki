@@ -21,6 +21,7 @@ Le standard VISA permet de communiquer avec de nombreux appareils de mesure l'ut
 ## NiceGUI
 Cette interface se base sur le framework web python [NiceGUI](https://github.com/zauberzeug/nicegui), lui même basé sur [FastAPI](https://fastapi.tiangolo.com/).  
 En supposant que Python 3.7 ait déjà été installé, NiceGUI peut directement être installé via PyPI :
+
 ```shell
 pip install nicegui  
 ```
@@ -30,24 +31,29 @@ La version utilisée pour l'interface à l'heure de l'écriture de ce guide est 
 
 L'implémentation du picoscope en python se fait à l'aide de la library [Pico-Python](https://github.com/colinoflynn/pico-python), qui permet une utilisation simplifiée, par rapport au [wrapper officiel](https://github.com/picotech/picosdk-python-wrappers). La library peut être installée via PyPI :
 
+```shell
 pip install picoscope
-
+```
 ## PyVISA
 La library Python [PyVISA](https://pyvisa.readthedocs.io/en/latest/index.html) permet de communiquer avec les appareils VISA, en supposant qu'une installation de VISA soit déjà présente sur l'ordinateur (voir plus haut). La library peut également être installée via PyPI :
 
-> pip install pyvisa
-
+```shell
+pip install pyvisa
+```
 ## Autres libraries Python
 L'interface nécessite également quelques librairies Python courantes, telles que Numpy ou Matplotlib, que l'on peut installer, si elles ne sont pas déjà présentes, via :
 
-> pip install matplotlib numpy 
-
+```shell
+pip install matplotlib numpy 
+```
 
 # Lancement de l'UI
 
 Une fois les dépendances installées, on peut démarrer l'UI simplement en exécutant `main.py` :
 
-> python3 main.py
+```shell
+python3 main.py
+```
 
 NiceGUI créé alors un serveur interne qui devient accessible localement depuis [https://127.0.0.1:8080/](https://127.0.0.1:8080/)
 
