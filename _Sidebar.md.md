@@ -15,5 +15,5 @@
 * [Structure du programme](https://github.com/yannickdusch/qsense/wiki/Structure-du-programme-%7C-Web-App)
 * [Création d'une nouvelle page](https://github.com/yannickdusch/qsense/wiki/Cr%C3%A9ation-d'une-nouvelle-page-%7C-Web-App)
 * [Utilisation de NiceGUI](https://github.com/yannickdusch/qsense/wiki/Utilisation-de-NiceGUI-%7C-Web-App)
-* [Interface Picoscope / PulseBlaster](https://github.com/yannickdusch/qsense/wiki/web-app-pico-pulse)
+* [Interface Picoscope / PulseBlaster](https://github.com/yannickdusch/qsense/wiki/Interfaces-Picoscope-et-PulseBlaster-%7C-Web-App)
 * [Interface ODMR](https://github.com/yannickdusch/qsense/wiki/web-app-odmr)
