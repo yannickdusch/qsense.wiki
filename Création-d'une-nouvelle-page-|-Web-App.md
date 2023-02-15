@@ -26,17 +26,23 @@ Le fichier \<nom page\>.py doit alors être de la forme : (par exemple pour exam
 # Description de la page
 #
 
-from ..theme import frame
 from nicegui import ui
+
+from ..theme import frame
+from .login import is_authenticated
+
 
 def create_example_page():
     @ui.page('/example') 
     def example_page():
-        with frame("Exemple") :
-            #
-            # Contenu de la page
-            #
-            ui.label("Page d'exemple")
+        if not is_authenticated(request):
+            return RedirectResponse('/login')
+        else:
+            with frame("Exemple") :
+                #
+                # Contenu de la page
+                #
+                ui.label("Page d'exemple")
 ```
 On y définit `create_example_page()`, qui sera importée puis appelée par `main.py` lors du lancement de l'UI.  
 La directive `@ui.page('/example')` permet d'indiquer à l'UI que la fonction suivante ( `example_page()` ) n'est à exécuter que lorsque l'utilisateur se connecte sur l'URL `/example`.  
