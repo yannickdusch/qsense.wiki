@@ -42,6 +42,8 @@ La library Python [PyVISA](https://pyvisa.readthedocs.io/en/latest/index.html) p
 ```shell
 pip install pyvisa
 ```
+## SpinAPI
+Un wrapper python est disponible pour SpinAPI ; il est directement fourni sous la forme d'un module python, et est donc inclus dans la web app (voir /app/pages/subscripts/spinapi.py). Il ne nécessite donc pas d'installation supplémentaire
 ## Autres libraries Python
 L'interface nécessite également quelques librairies Python courantes, telles que Numpy ou Matplotlib, que l'on peut installer, si elles ne sont pas déjà présentes, via :
 
