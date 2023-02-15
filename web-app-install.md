@@ -13,9 +13,11 @@ Sur Linux, le driver seul peut être installé via :
 sudo apt-get install libps5000a
 ```
 ## VISA
-Le standard VISA permet de communiquer avec de nombreux appareils de mesure l'utilisant. L'interface utilise la library Python PyVISA (voir plus bas), qui permet de communiquer simplement avec ces appareils. Elle nécessite néanmoins l'installation d'une implémentation de VISA telle que celle de National Instrument, qu'il faut donc installer depuis [leur site officiel](https://www.ni.com/fr-fr/support/downloads/drivers/download.ni-visa.html#460225).
+Le standard VISA permet de communiquer avec de nombreux appareils de mesure l'utilisant. L'interface utilise la library Python PyVISA (voir plus bas), qui permet de communiquer simplement avec ces appareils. Elle nécessite néanmoins l'installation d'une implémentation de VISA telle que celle de National Instrument, qu'il faut donc installer depuis [leur site officiel](https://www.ni.com/fr-fr/support/downloads/drivers/download.ni-visa.html#460225).  
 
-  
+## SpinAPI
+Pour pouvoir communiquer avec le PulseBlasterUSB (PulseBlasterESR-PRO-500-USB-RM), il faut installer SpinAPI : Pour cela, utiliser l'universal installer disponible sur [le site officiel](www.spincore.com/support/spinapi/) de SpinCore  
+
 ## Interface
 ---
 ## NiceGUI
@@ -44,7 +46,7 @@ pip install pyvisa
 L'interface nécessite également quelques librairies Python courantes, telles que Numpy ou Matplotlib, que l'on peut installer, si elles ne sont pas déjà présentes, via :
 
 ```shell
-pip install matplotlib numpy 
+pip install matplotlib numpy hashlib itsdangerous pyserial
 ```
 
 # Lancement de l'UI
