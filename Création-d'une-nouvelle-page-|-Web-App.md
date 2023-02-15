@@ -136,6 +136,6 @@ list_cards = {
   ## Résultat
   Une fois ces changements appliqués, on observe, sur la page d'accueil :
 
-  ![Exemple ajout de page - page d'accueil](./images/new_page_example_main.png)
+  ![Exemple ajout de page - page d'accueil](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/images/new_page_example_main.png)
   Et, en cliquant sur l'un des liens vers la page d'exemple :
-  ![Exemple ajout de page - page d'exemple](./images/new_page_example_page.png)
+  ![Exemple ajout de page - page d'exemple](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/images/new_page_example_page.png)
