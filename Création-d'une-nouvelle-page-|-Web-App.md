@@ -54,7 +54,7 @@ La directive `@ui.page('/example')` permet d'indiquer à l'UI que la fonction su
 On vérifie ensuite si l'utilisateur est connecté ou non, grâce à `is_authenticated(request)` (voir login.py) : si ce n'est pas le cas, on le redirige vers la page d'authentification.  
 On rajoute ensuite le thème global à la page (header avec le nom de l'app/menu/titre de page, footer, ...) en important `frame` de `theme.py` ; on indique en argument le titre de page à afficher dans le header, ici, `"Exemple"`, et la requête `request`, pour pouvoir afficher le nom de l'utilisateur dans le footer s'il est connecté.  
   
-On peut enfin rajouter le contenu de la page en elle même, ici, un simple label "Page d'exemple". 
+On peut enfin rajouter le contenu de la page en elle même, ici, un simple label "Page d'exemple". Pour plus de détails sur la création du contenu, voir [utilisation de NiceGUI](https://github.com/yannickdusch/qsense/wiki/Utilisation-de-NiceGUI-%7C-Web-App)
 
 ### Note :
 Si la page nécessite d'établir une connexion à des éléments matériels, celle ci ne sera établie que pour une session de la page, et donc un seul utilisateur. Il faut penser à déconnecter les appareils lorsque l'utilisateur se déconnecte (i.e. ferme la page) (Sinon, la connexion restera établie tant que l'UI ne sera pas redémarrée, et tous les utilisateurs se connectant après le premier n'y auront pas accès). Pour cela, il faut importer `nicegui.app` et passer une fonction à `app.on_disconnect`. Par exemple :
