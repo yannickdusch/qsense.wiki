@@ -20,3 +20,8 @@ Ses dimensions sont présentées ci-dessous.
 Le champ généré est dirigé de l'une des parties à l'autre. Une simple pression sur le manche permet de rapprocher les deux côtés, intensifiant le champ qui règne dans la zone d'intérêt, où le champ est supposé parallèle aux faces circulaires des aimants. Une rapide simulation (stationnaire 2D, sur _Comsol_) permet de visualiser qualitativement le champ que l'on génère avec un tel aimant. Pour la simulation, on a choisi par défaut le néodyme N35.
 
 ![image](https://user-images.githubusercontent.com/92740883/218499009-3f3e7e68-c3a5-4ba3-bb85-dd37eb8e66d2.png)
+
+
+On présente ci-dessous le résultat d'une simulation 3D. Le champ de vecteurs est situé dans un pavé droit de 4×4×2 mm³, à égale distance des axes de révolution des deux aimants.
+
+![image](https://user-images.githubusercontent.com/92740883/219320171-54251e4b-a982-4b05-8eaf-432cb5b18998.png)
