@@ -43,6 +43,18 @@ Dans le repère (X,Y,Z) du capteur on a donc :
 - BZ = -Bz = -0,6826 mT
 
 Ce qui nous donne, en coordonnées sphériques : 
-- B = 15,50 mT
-- ϴ = 1,6149 rad = 0,51π rad
-- ϕ = 1,5706 rad = 0,50π rad
+- Bsim = 15,50 mT
+- ϴsim = 1,6149 rad = 0,51π rad
+- ϕsim = 1,5706 rad = 0,50π rad
+
+On réalise une mesure à l'aide du programme MF3Dplot.py développé dans le cadre de l'utilisation du capteur.
+
+![Mesure Aimant](https://user-images.githubusercontent.com/92740883/219689711-a074b7aa-b1bd-4336-b7bf-077380735c2b.png)
+
+
+On obtient : 
+- Bm = 10,55 mT
+- ϴm = 0,5π rad
+- ϕm = 0,5π rad
+
+L'aimant réel est donc un peu moins puissant que l'aimant au néodyme N35 de la simulation.
