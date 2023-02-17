@@ -25,3 +25,24 @@ Le champ généré est dirigé de l'une des parties à l'autre. Une simple press
 On présente ci-dessous le résultat d'une simulation 3D. Le champ de vecteurs est situé dans un pavé droit de 4×4×2 mm³, à égale distance des axes de révolution des deux aimants.
 
 ![image](https://user-images.githubusercontent.com/92740883/219320171-54251e4b-a982-4b05-8eaf-432cb5b18998.png)
+
+
+On se propose de comparer les résultats de simulation avec des résultats expérimentaux. Pour cela, on se dote du capteur MagVector MV2 et l'on s'arrange pour disposer l'aimant permanent comme montré ci-dessous.
+
+![Test Permagnet](https://user-images.githubusercontent.com/92740883/219606965-42f0f82b-cea5-44f8-9414-4a64d4ef2e1b.png)
+
+
+On exporte les résultats de simulation 3D afin d'en traiter les données (5×5×3 = 75 vecteurs de champ). Le champ moyen calculé vaut (dans le repère (x,y,z)) : 
+- Bx = -15,4824 mT
+- By = 0,0034 mT
+- Bz = 0,6826 mT
+
+Dans le repère (X,Y,Z) du capteur on a donc : 
+- BX = By = 0,0034 mT
+- BY = -Bx = 15,4824 mT
+- BZ = -Bz = -0,6826 mT
+
+Ce qui nous donne, en coordonnées sphériques : 
+- B = 15,50 mT
+- ϴ = 1,6149 rad = 0,51π rad
+- ϕ = 1,5706 rad = 0,50π rad
