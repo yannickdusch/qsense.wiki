@@ -133,7 +133,7 @@ def some_function():
     texte = "Valeur rentrée : %d" % number.value
     label.set_text(texte)
 
-number = ui.number("Entrez une valeur", value=1, format="%.2f", on_change=some_function))
+number = ui.number("Entrez une valeur", value=1, format="%.2f", on_change=some_function)
 label = ui.label("Valeur rentrée : 1")
 
 ui.run()
@@ -152,7 +152,7 @@ def some_function():
     texte = "Valeur rentrée : %s" % input.value
     label.set_text(texte)
 
-input = ui.input("Entrez une valeur", value="azerty", on_change=some_function))
+input = ui.input("Entrez une valeur", value="azerty", on_change=some_function)
 label = ui.label("Valeur rentrée : azerty")
 
 ui.run()
@@ -209,6 +209,7 @@ Un autre exemple se trouve dans `home.py`, lorsqu'il faut rediriger l'utilisateu
 
 Il n'est pas possible de passer à la fonction des arguments autres que ceux de l'event : on peut contourner cela en passant des arguments via une fonction lambda, mais il n'est alors plus possible de récupérer les arguments de l'event, c'est l'un ou l'autre. Par exemple :  
 ```python
+from nicegui import ui
 def some_function(texte):
     ui.label(texte)
 
@@ -222,6 +223,7 @@ Les menus et dialogs sont des éléments qu'il faut "ouvrir" et "fermer" manuell
 Un menu est similaire à une sélection dropdown, mais, au lieu de contenir des valeurs, il contient d'autres éléments intéractifs (les `ui.menu_item()`), qui se comportent comme des boutons. On peut ouvrir ou fermer un menu avec `<menu>.open() ou <menu>.close()`
 ```python
 from nicegui import ui
+from nicegui.events import ClickEventArguments
 
 def some_function(e:ClickEventArguments):
     texte = "ID de l'item cliqué : %d" % e.sender.id
@@ -247,9 +249,9 @@ from nicegui import ui
 example_dialog = ui.dialog()
 ui.button("Ouvrir le dialog", on_click=example_dialog.open)
 with example_dialog:
-    ui.card():
+    with ui.card():
         ui.label("Un message")
-        ui.button("Fermer", example_dialog.close)
+        ui.button("Fermer", on_click=example_dialog.close)
 
 ui.run()
 ```
@@ -274,6 +276,8 @@ with some_plot:
     data_x.append(4)
     data_y.append(15)
     plt.plot(data_x, data_y)
+
+ui.run()
 ```
 [Exemple 15]()
 # Structure d'une page
@@ -284,6 +288,8 @@ Une page peut globalement être séparé en plusieurs parties :
 * La définition des fonctions utilisées par l'interface (i.e. l'initialisation des différents instruments, les fonctions à exécuter lors de l'appui des différents boutons, ...
 * La création du layout de l'interface
 * Les fonctions diverses ; par exemple, la fonction à exécuter lorsque l'utilisateur quitte la page
+Remarque :
+Il n'y a pas besoin d'appeler ui.run() dans le fichier d'une page, puisque la fonction qui permet de créer la page (dans laquelle se situe tout le contenu) est appelée dans main.py, à la fin duquel se situe ui.run())
 
 Par exemple :  
 ```python
