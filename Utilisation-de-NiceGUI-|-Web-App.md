@@ -123,8 +123,42 @@ ui.run()
 ```
 [Exemple 6]()
 Le premier argument donné à `ui.select()` permet de définir les différentes valeurs possibles, soit sous forme de dictionnaire, soit sous forme de liste L'argument value permet de définir la valeur sélectionnée par défaut  
-On peut ensuite récupérer la valeur actuellement sélectionnée via `<element>.value()` (Par exemple, pour mettre à jour un instrument en fonction des paramètres rentrés par l'utilisateur). De même, on peut manuellement sélectionner une valeur avec <element>.set_value(<valeur>)
+On peut ensuite récupérer la valeur actuellement sélectionnée via `<element>.value()` (Par exemple, pour mettre à jour un instrument en fonction des paramètres rentrés par l'utilisateur). De même, on peut manuellement sélectionner une valeur avec `<element>.set_value(<valeur>)`
 
+L'utilisateur peut également entrer directement des valeurs numériques via `number.input()` :  
+```python
+from nicegui import ui
+
+def some_function():
+    texte = "Valeur rentrée : %d" % number.value
+    label.set_text(texte)
+
+number = ui.number("Entrez une valeur", value=1, format="%.2f", on_change=some_function))
+label = ui.label("Valeur rentrée : 1")
+
+ui.run()
+```
+[Exemple 7]()  
+Le premier argument de `ui.number()` correspond au nom à afficher, `value` à la valeur par défaut, `format` permet de formatter le nombre affiché (ici, 2 chiffres après la virgule), et `on_change` la fonction à exécuter lorsque la valeur est modifiée.  
+Note :  
+La fonction renseignée dans `on_change` est appelée au moindre changement, même si l'utilisateur est encore en train de modifier le nombre, y compris lorsque le champs à remplir est vide : `<number>.value` peut alors retourner `None`
+
+`ui.input` fonctionne de façon analogue à `ui.number`, mais permet de rentrer du texte : 
+
+```python
+from nicegui import ui
+
+def some_function():
+    texte = "Valeur rentrée : %s" % input.value
+    label.set_text(texte)
+
+input = ui.input("Entrez une valeur", value="azerty", on_change=some_function))
+label = ui.label("Valeur rentrée : azerty")
+
+ui.run()
+```
+
+[Exemple 8]()
 ## Boutons
 On peut simplement créer des boutons avec `ui.button()`
 Le premier argument est le texte du bouton. On définit ensuite une fonction à exécuter lorsque le bouton est cliqué, que l'on passe en second argument `on_click` :    
@@ -135,10 +169,9 @@ def some_function():
     ui.label("Bouton cliqué")
 
 ui.button("Ceci est un bouton", on_click=some_function)
-
 ui.run()
 ```
-[Exemple 7]()
+[Exemple 9]()
 On peut aussi récupérer des informations sur l'event de clic, notamment l'ID du bouton cliqué, ou même des informations sur l'utilisateur.  
 Pour cela, il faut indiquer à NiceGUI, lors de la définition de la fonction, qu'elle prend en argument l'event de clic ; il faut donc importer l'event en lui même, et le rajouter dans les arguments :
 ```python
@@ -153,7 +186,7 @@ ui.button("Ceci est un bouton", on_click=some_function)
 
 ui.run()
 ```
-[Exemple 8]()
+[Exemple 10]()
 On peut alors récupérer l'ID du bouton cliqué via e.sender.id ; cela peut notamment servir si l'on a un ensemble de boutons réalisant différentes actions, que l'on souhaite relier à une unique fonction. Par exemple :  
 ```python
 from nicegui import ui
@@ -171,7 +204,7 @@ button_2 = ui.button("Bouton 2", on_click=some_function)
 
 ui.run()
 ```
-[Exemple 9]()
+[Exemple 11]()
 Un autre exemple se trouve dans `home.py`, lorsqu'il faut rediriger l'utilisateur vers la bonne page d'expérience en fonction de quel bouton a été cliqué
 
 Il n'est pas possible de passer à la fonction des arguments autres que ceux de l'event : on peut contourner cela en passant des arguments via une fonction lambda, mais il n'est alors plus possible de récupérer les arguments de l'event, c'est l'un ou l'autre. Par exemple :  
@@ -183,10 +216,10 @@ ui.button("Bouton 1", on_click=lambda: some_function("Bouton cliqué"))
 
 ui.run()
 ```
-[Exemple 10]()
+[Exemple 12]()
 ## Menus, Dialogs
 Les menus et dialogs sont des éléments qu'il faut "ouvrir" et "fermer" manuellement
-Un menu est similaire à une sélection dropdown, mais, au lieu de contenir des valeurs, il contient d'autres éléments intéractifs (les `ui.menu_item()`), qui se comportent comme des boutons. On peut ouvrir ou fermer un menu avec <menu>.open() ou <menu>.close()
+Un menu est similaire à une sélection dropdown, mais, au lieu de contenir des valeurs, il contient d'autres éléments intéractifs (les `ui.menu_item()`), qui se comportent comme des boutons. On peut ouvrir ou fermer un menu avec `<menu>.open() ou <menu>.close()`
 ```python
 from nicegui import ui
 
@@ -204,7 +237,7 @@ with example_menu:
 
 ui.run()
 ```
-[Exemple 11]()
+[Exemple 13]()
 (Il faut penser à rajouter le dernier bouton pour fermer le menu une fois qu'il est ouvert)
 
 Les dialogs sont des conteneurs qui apparaissent au dessus de tout le reste : ils peuvent servir à afficher un message spécial (notamment les messages d'erreur de l'interface, voir `utils.py`
@@ -220,7 +253,29 @@ with example_dialog:
 
 ui.run()
 ```
-[Exemple 12]()
+[Exemple 14]()
+
+## Affichage de données
+NiceGUI permet d'afficher des graphes en intégrant directement matplotlib :  utiliser `ui.plot()` permet de créer un conteneur dans lequel se situe une figure matplotlib (sorte d'espace de travail), que l'on peut ensuite utiliser comme dans n'importe quel programme utilisant matplotlib (il ne faut en revanche pas exécuter plt.show()).
+Si l'on souhaite faire un graphe dynamique, il faut fournir comme argument `close=False` à `ui.plot()` pour indiquer à matplotlib de ne pas fermer la figure, si l'on veut pouvoir la modifier par la suite
+```python
+from nicegui import ui
+from matplotlib import pyplot as plt
+
+data_x = [0,1,2,3]
+data_y = [5,4,6,9]
+with ui.plot(close=False) as some_plot:
+    plt.plot(data_x, data_y)
+
+# ...
+
+with some_plot:
+    plt.clf() # On vide la figure
+    data_x.append(4)
+    data_y.append(15)
+    plt.plot(data_x, data_y)
+```
+[Exemple 15]()
 # Structure d'une page
 La création d'une page est détaillée [sur cette page](https://github.com/yannickdusch/qsense/wiki/Cr%C3%A9ation-d'une-nouvelle-page-%7C-Web-App)
 Une page peut globalement être séparé en plusieurs parties :  
@@ -288,5 +343,8 @@ def create_pico_ui(): # Fonction exécutée par main.py
                         pico.ps.close() # Et on ferme le Pico
                 app.on_disconnect(on_disconnect) # On règle l'app pour qu'elle exécute on_disconnect lorsqu'un utilisateur ferme la page, pour libérer la connexion au picoscope
 ```
+
 # Exemples
 ## Création d'une carte pour contrôler un instrument
+## Création d'un graphique intéractif 
+On cherche à créer un graphique 
