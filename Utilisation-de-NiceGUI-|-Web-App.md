@@ -31,7 +31,7 @@ with ui.row():
 ui.run()
 ```
 Permet d'obtenir trois labels de texte sur une même ligne :  
-[Exemple 1]()  
+[Exemple 1](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_1.png)  
 Un autre exemple, ou l'on créer des sous-conteneurs : 
 ```python
 from nicegui import ui
@@ -49,7 +49,7 @@ with ui.column():
 ui.run()
 ```
 Permet d'obtenir deux lignes de labels de texte :  
-[Exemple 2]()  
+[Exemple 2](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_2.png)  
 On peut également donner un nom aux différents éléments et conteneurs, pour les modifier par la suite ; ce n'est qu'au moment de leur déclaration (lors de l'appel à ui.xxx() ) que leur mise en page et position sont définies, toute modification de l'élément/conteneur par la suite n'aura pas d'effet sur celles-ci.    
 
 ```python
@@ -68,7 +68,7 @@ with example_card: # On rajoute un élément dans la card, donc à la suite de e
 ui.run()
 ```
 Permet d'obtenir :  
-[Exemple 3]()  
+[Exemple 3](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_3.png)  
 
 On peut appliquer des classes Quasar aux lignes/colonnes pour changer l'alignement/la position des éléments à l'intérieur, aux labels pour changer le style du texte, etc... à l'aide de la méthode `.classes()` : on fournit en argument un str contenant les différentes classes, séparées par des espaces. On peut également supprimer des classes en ajoutant un argument `remove="<classes à enlever>"`
 Par exemple :  
@@ -84,7 +84,7 @@ with ui.column().classes("items-end"): # On aligne les éléments de la colonne 
 ui.run()
 ```
 On obtient :  
-[Exemple 4]()
+[Exemple 4](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_4.png)
 
 On peut aussi supprimer un ou tous les éléments d'un conteneur, grâce aux méthodes `<container>.remove(<element>)` ou `<container>.clear()` :  
 ```python
@@ -102,7 +102,7 @@ example_row_2.clear()
 
 ui.run()
 ```
-[Exemple 5]()  
+[Exemple 5](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_5.png)  
 
 # Eléments intéractifs  
 NiceGUI permet de créer de nombreux éléments permettant d'intéragir avec l'utilisateur : les plus utiles sont détaillés dans cette section
@@ -121,7 +121,7 @@ ui.select({1:"Valeur 1", 2:"Valeur 2", 3:"Valeur 3"}, value=2)
 
 ui.run()
 ```
-[Exemple 6]()
+[Exemple 6](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_6.png)
 Le premier argument donné à `ui.select()` permet de définir les différentes valeurs possibles, soit sous forme de dictionnaire, soit sous forme de liste L'argument value permet de définir la valeur sélectionnée par défaut  
 On peut ensuite récupérer la valeur actuellement sélectionnée via `<element>.value()` (Par exemple, pour mettre à jour un instrument en fonction des paramètres rentrés par l'utilisateur). De même, on peut manuellement sélectionner une valeur avec `<element>.set_value(<valeur>)`
 
@@ -138,7 +138,7 @@ label = ui.label("Valeur rentrée : 1")
 
 ui.run()
 ```
-[Exemple 7]()  
+[Exemple 7](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_7.png)  
 Le premier argument de `ui.number()` correspond au nom à afficher, `value` à la valeur par défaut, `format` permet de formatter le nombre affiché (ici, 2 chiffres après la virgule), et `on_change` la fonction à exécuter lorsque la valeur est modifiée.  
 Note :  
 La fonction renseignée dans `on_change` est appelée au moindre changement, même si l'utilisateur est encore en train de modifier le nombre, y compris lorsque le champs à remplir est vide : `<number>.value` peut alors retourner `None`
@@ -158,7 +158,7 @@ label = ui.label("Valeur rentrée : azerty")
 ui.run()
 ```
 
-[Exemple 8]()
+[Exemple 8](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_8.png)
 ## Boutons
 On peut simplement créer des boutons avec `ui.button()`
 Le premier argument est le texte du bouton. On définit ensuite une fonction à exécuter lorsque le bouton est cliqué, que l'on passe en second argument `on_click` :    
@@ -171,7 +171,10 @@ def some_function():
 ui.button("Ceci est un bouton", on_click=some_function)
 ui.run()
 ```
-[Exemple 9]()
+Avant le clic:
+[Exemple 9a](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_9_a.png)
+Après le clic:
+[Exemple 9b](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_9_b.png)
 On peut aussi récupérer des informations sur l'event de clic, notamment l'ID du bouton cliqué, ou même des informations sur l'utilisateur.  
 Pour cela, il faut indiquer à NiceGUI, lors de la définition de la fonction, qu'elle prend en argument l'event de clic ; il faut donc importer l'event en lui même, et le rajouter dans les arguments :
 ```python
@@ -186,7 +189,7 @@ ui.button("Ceci est un bouton", on_click=some_function)
 
 ui.run()
 ```
-[Exemple 10]()
+[Exemple 10](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_10.png)
 On peut alors récupérer l'ID du bouton cliqué via e.sender.id ; cela peut notamment servir si l'on a un ensemble de boutons réalisant différentes actions, que l'on souhaite relier à une unique fonction. Par exemple :  
 ```python
 from nicegui import ui
@@ -204,7 +207,7 @@ button_2 = ui.button("Bouton 2", on_click=some_function)
 
 ui.run()
 ```
-[Exemple 11]()
+[Exemple 11](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_11.png)
 Un autre exemple se trouve dans `home.py`, lorsqu'il faut rediriger l'utilisateur vers la bonne page d'expérience en fonction de quel bouton a été cliqué
 
 Il n'est pas possible de passer à la fonction des arguments autres que ceux de l'event : on peut contourner cela en passant des arguments via une fonction lambda, mais il n'est alors plus possible de récupérer les arguments de l'event, c'est l'un ou l'autre. Par exemple :  
@@ -217,7 +220,7 @@ ui.button("Bouton 1", on_click=lambda: some_function("Bouton cliqué"))
 
 ui.run()
 ```
-[Exemple 12]()
+[Exemple 12](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_12.png)
 ## Menus, Dialogs
 Les menus et dialogs sont des éléments qu'il faut "ouvrir" et "fermer" manuellement
 Un menu est similaire à une sélection dropdown, mais, au lieu de contenir des valeurs, il contient d'autres éléments intéractifs (les `ui.menu_item()`), qui se comportent comme des boutons. On peut ouvrir ou fermer un menu avec `<menu>.open() ou <menu>.close()`
@@ -239,7 +242,10 @@ with example_menu:
 
 ui.run()
 ```
-[Exemple 13]()
+Avant l'ouverture du menu :
+[Exemple 13a](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_13_a.png)
+Après : 
+[Exemple 13b](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_13_b.png)
 (Il faut penser à rajouter le dernier bouton pour fermer le menu une fois qu'il est ouvert)
 
 Les dialogs sont des conteneurs qui apparaissent au dessus de tout le reste : ils peuvent servir à afficher un message spécial (notamment les messages d'erreur de l'interface, voir `utils.py`
@@ -255,7 +261,7 @@ with example_dialog:
 
 ui.run()
 ```
-[Exemple 14]()
+[Exemple 14](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_14.png)
 
 ## Affichage de données
 NiceGUI permet d'afficher des graphes en intégrant directement matplotlib :  utiliser `ui.plot()` permet de créer un conteneur dans lequel se situe une figure matplotlib (sorte d'espace de travail), que l'on peut ensuite utiliser comme dans n'importe quel programme utilisant matplotlib (il ne faut en revanche pas exécuter plt.show()).
@@ -279,7 +285,7 @@ with some_plot:
 
 ui.run()
 ```
-[Exemple 15]()
+[Exemple 15](https://github.com/yannickdusch/qsense/blob/main/Web%20App/doc/nicegui_example_15.png)
 # Structure d'une page
 La création d'une page est détaillée [sur cette page](https://github.com/yannickdusch/qsense/wiki/Cr%C3%A9ation-d'une-nouvelle-page-%7C-Web-App)
 Une page peut globalement être séparé en plusieurs parties :  
